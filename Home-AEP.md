@@ -16,12 +16,14 @@ The logger, which operates daily, is also a transaction history. This logger sum
 The Trendlogger also offers more. The Trendlog allows a visual view of all trend processes, by diagram (relative numbers) and by graph (absolute numbers).
 
 ## Features
-* All basic mechanics, except Action- & Trendlogger can be switched off.
+* Alsolute basic commands, like pay, take etc.
+* All basic mechanics, except action & trend logger can be disabled.
 * Plugin supports internally ChestShop, JobsReborn and Headdatabase.
 * The many statistical and analytical commands.
 * Each command and permission is variable adjustable.
 * An API for the Action- & Trendloggersystem. Simply call the respective event via buckkit.
 * Up to 11 languages are supported. German and English are always included by default.
+* One can freeze the account of a player as a penalty.
 
 ## Future Feature
 * Bank account system
@@ -51,12 +53,14 @@ Der pro Tag agierende Logger, ist ebenso eine Transaktionshistorie. Dieser Logge
 Der Trendlogger bietet auch noch mehr. Der Trendlog ermöglicht eine Visuelle Ansicht aller Trendverläufe, per Diagramm (Relative Zahlen) und per Grafik (absolute Zahlen).
 
 ## Features
+* Alsolute Grundbefehle, wie pay, take etc.
 * Alle Grundmechaniken, bis auf Action- & Trendlogger sind abschaltbar.
 * Plugin untersützt intern ChestShop, JobsReborn und Headdatabase.
 * Die vielen statistischen und analytischen Befehle.
 * Jeder Befehl und Permission ist variabel einstellbar.
 * Eine API für das Action- & Trendloggersystem. Einfach per Bukkit das jeweilige Event rufen.
 * Insgesamt bis zu 11 Sprachen werden unterstützt. Von Haus aus sind immer Deutsch und Englisch mit dabei.
+* Man kann als Strafe das Konto eines Spielers einfrieren.
 
 ## Future Feature
 * Bankkontosystem
