@@ -1,1 +1,0 @@
-Hier kommt die deutsche Version der Befehle.
