@@ -1,6 +1,8 @@
 # English
 AdvancedEconomyPlus, or AEP, is an economy plugin. It simulates a currency for players in Minecraft. Of course you can choose the currency name and the starting money yourself.
 
+**Attention! The plugin requires Mysql and the plugin Vault!**
+
 ## Basic mechanics
 ### Player accounts
 Player accounts are understood to be the money "that the player carries on his body". The basic command is in /money (default). Players can transfer money to each other, and this mechanism is also used to process most of the internal monetary procedures. So if money comes in via jobs or by voting, it is handled internally.
@@ -33,6 +35,8 @@ The Trendlogger also offers more. The Trendlog allows a visual view of all trend
 
 # Deutsch
 AdvancedEconomyPlus, oder AEP, genannt, ist ein Economy Plugin. Es simuliert eine Währung für Spieler in Minecraft. Dabei kann man den Währungsnamen sowie das Startgeld natürlich selbst bestimmen.
+
+**Achtung! Das Plugin benötigt Mysql und das Plugin Vault!**
 
 ## Grundmechaniken
 ### Spielerkonten
