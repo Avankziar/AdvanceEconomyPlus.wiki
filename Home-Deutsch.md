@@ -1,5 +1,4 @@
-AdvancedEconomyPlus, oder AEP, genannt, ist ein Economy Plugin. Es simuliert eine Währung für Spieler in Minecraft. Dabei kann man den Währungsnamen sowie das Startgeld natürlich selbst bestimmen.
-
+AdvancedEconomyPlus, oder AEP, genannt, ist ein Economy Plugin. Es simuliert eine Währung für Spieler in Minecraft. Dabei kann man den Währungsnamen sowie das Startgeld natürlich selbst bestimmen.<br>
 **Achtung! Das Plugin benötigt Mysql und das Plugin Vault!**
 
 # Grundmechaniken
@@ -14,28 +13,28 @@ Der per Aktion agierende Logger, ist eine Transaktionshistorie. Er registriert a
 Der Actionlogger bietet aber noch mehr. Durch die sogenannten LoggerSettings-Gui kann man den Log ganz spezifisch absuchen.
 
 ## TrendLogger
-Der pro Tag agierende Logger, ist ebenso eine Transaktionshistorie. Dieser Logger summiert alle eingerichteten Transaktionen. Abläufe gelten wie beim ActionLogger. Bedeutet, dass es entweder intern oder extern implementiert sein muss.
+Der pro Tag agierende Logger, ist ebenso eine Transaktionshistorie. Dieser Logger summiert alle eingerichteten Transaktionen. Abläufe gelten wie beim ActionLogger. Bedeutet, dass es entweder intern oder extern implementiert sein muss.<br>
 Der Trendlogger bietet auch noch mehr. Der Trendlog ermöglicht eine Visuelle Ansicht aller Trendverläufe, per Diagramm (Relative Zahlen) und per Grafik (absolute Zahlen).
 
 ## LoggerSettings-Gui (mit Build 4)
-Ob Action- oder Trendlog, beide kann man in der LoggerSettings-Gui so einstellen, dass es nach spezifischen Einstellungen filtert.<br>
-![Das Gui ansich](https://www.spigotmc.org/attachments/loggersettings-jpg.573784/?temp_hash=e9b251080ea0b75bc116644d369c3f97)
+Ob Action- oder Trendlog, beide kann man in der LoggerSettings-Gui so einstellen, dass es nach spezifischen Einstellungen filtert.<br><br>
+![Das Gui ansich](https://www.spigotmc.org/attachments/loggersettings-jpg.573784/?temp_hash=e9b251080ea0b75bc116644d369c3f97)<br><br>
 
-Das Gui ist unterteilt in verschiedene Parameter.
-Oben Links, Cyan-Wolleblöcke : Minimum-Parameter
-Oben Rechts, Blaue-Wolleblöcke : Maximum-Parameter
-Links, Redstonefackel : Auf- & Absteigend-Parameter
-Rechts, Redstonefackel : Id oder Betrag.Parameter
-Oben, Targetblöcke : Absender(oben links), Auftraggeber (Oben mitte), Empfänger (Oben rechts), Kommentar (2. Reihe)
-Links, Violettewolleblöcke : Anfangsstand
-Rechts, Magentawolleblöcke : Letzterstand
-Rechts und Links, Bücher : Speicherslots für vordefinierte LoggerSettings
-Birkentüre : Chatausgabe BarChart
-Eichentüre : Chatausgabe Diagramm
-Fichtentüre : Chatausgabe Log
-Schwarzeichentüre : Chatausgabe Grafik 
+Das Gui ist unterteilt in verschiedene Parameter.<br>
+Oben Links, Cyan-Wolleblöcke : Minimum-Parameter<br>
+Oben Rechts, Blaue-Wolleblöcke : Maximum-Parameter<br>
+Links, Redstonefackel : Auf- & Absteigend-Parameter<br>
+Rechts, Redstonefackel : Id oder Betrag.Parameter<br>
+Oben, Targetblöcke : Absender(oben links), Auftraggeber (Oben mitte), Empfänger (Oben rechts), Kommentar (2. Reihe)<br>
+Links, Violettewolleblöcke : Anfangsstand<br>
+Rechts, Magentawolleblöcke : Letzterstand<br>
+Rechts und Links, Bücher : Speicherslots für vordefinierte LoggerSettings<br>
+Birkentüre : Chatausgabe BarChart<br>
+Eichentüre : Chatausgabe Diagramm<br>
+Fichtentüre : Chatausgabe Log<br>
+Schwarzeichentüre : Chatausgabe Grafik<br><br>
 
-![Die Beschreibung von Minimum-Parameter als Beispiel](https://www.spigotmc.org/attachments/loggersettings-min-jpg.573783/?temp_hash=e9b251080ea0b75bc116644d369c3f97)
+![Die Beschreibung von Minimum-Parameter als Beispiel](https://www.spigotmc.org/attachments/loggersettings-min-jpg.573783/?temp_hash=e9b251080ea0b75bc116644d369c3f97)<br>
 
 # Features
 * Alsolute Grundbefehle, wie pay, take etc.
