@@ -8,7 +8,8 @@ Was nun folgt ist die "commands.yml" im Grundzustand mit den erweiterten Erklär
 
 ***
 
-# Economy "econ" (Die Allgemeinen Befehle)
+# Economy
+(Die Allgemeinen Befehle)<br>
 Dieser Befehl ist ein Informationsbefehl. Er gibt im Ingame-Chat alle für den Spieler nutzbaren Befehle an, mit den Erklärungen aus der jeweiligen "Sprach"-Datei. Die Ausgabe im Chat ist anklickbar, und gibt dann in die Chat-Zeile das wieder, was in der "commands.yml" unter "Suggestion" steht.
 ## deletelog
 Dieser Befehl ist zum Löschen einen bestimmten ActionLoggers da. Mehr Erklärung was ein ActionLogger ist [hier](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/Logger-Action-&-Trend).
@@ -18,23 +19,22 @@ Adminbefehl um alle Informationen, welche das Plugin über diesen Spieler hat, o
 ## recomment
 Dieser Befehl lässt ein die Notiz/Anhang eines ActionLogger ändern. Farbcode (&2 ect.) ist nutzbar.
 
-# Money "money" (Alles was mit dem Spieler und seinen eigenen Geld zu tun hat)
+# Money
+(Alles was mit dem Spieler und seinen eigenen Geld zu tun hat)<br>
 Der Befehl zeigt das eigene Spielerkonto und wieviel sich darauf befindent.
-## Grundbefehle
-Grundbefehle sind Befehle, die den Grund jedes Economyplugin sind, sowie auch nicht irgendwo anderes unterzubringen sind.
-### freeze
+## freeze
 /money freeze <Spielername> | Friert das Spielerkonto ein oder gibt es frei. Kann zu Problemen führen, wenn andere Plugins mit Economy-Anbindung "unzureichend" programmiert sind.
-### give
+## give
 /money give <Spielername> <Betrag> <CustomSender> <CustomAuftraggeber> [Notiz] | Überweist den Betrag auf das Spielerkonto. CustomSender ist ein FakeSpieler, dieser kann alles mögliche sein. CustomAuftraggeber das gleiche. Notiz ünterstützt auch ColorCode (&c etc.) 
-### pay
+## pay
 /money pay <Spielername> <Betrag> [Notiz] &f| Zahlt dem Spieler den Betrag. Notiz ünterstützt auch ColorCode (&c etc.) 
 ### set
 /money set <Spielername> <Betrag> <customEmpfänger> <customAuftraggeber> [Notiz] &f| Setzt das Guthaben des Spielers auf den gewünschten Betrag. Siehe /money give für Custom...
-### take
+## take
 /money take <Spielername> <Betrag> <customEmpfänger> <customAuftraggeber> [Notiz] &f| Zieht den Betrag vom Spielerkonto ab. Siehe /money give für Custom...
-### toggle
+## toggle
 /money toggle &f| Schaltet Nachrichten aus und ein, die als Überweisung auf euer Spielerkonto eingehen.
-### top
+## top
 /money top [Seitenzahl] &f| Zeigt die Liste der bestbetuchten Spieler an.
 ## ActionLog
 /money actionlog [Seitenzahl] [Spielername] &f| Zeigt direkt den Aktionlog bei den aktuellen Einstellungen. Dies ist ein Shortcut Befehl zu /money loggersettings
@@ -48,7 +48,9 @@ Grundbefehle sind Befehle, die den Grund jedes Economyplugin sind, sowie auch ni
 /money loggersettings other [Spielername] &f| Öffnet die Gui eines anderen Spielers. Funktioniert nur, wenn der Spieler aktiv ein Gui geöffnet hat.
 ### text
 /money loggersettings text <Text...> &f| Texteditor für bestimmte Parameter der Gui. Nur benutzbar, wenn die GUI einen dazu auffordert.
-# Daueraufträge (Sich wiederholende Überweisungen mit gleichem Betrag und gleichem Empfänger) (Zurzeit nur für Spieler zu Spieler Überweisungen)
+# Daueraufträge 
+(Sich wiederholende Überweisungen mit gleichem Betrag und gleichem Empfänger) (Zurzeit nur für Spieler zu Spieler Überweisungen)
 //TODO
-# Kredite (Leihen von Geld von einem Spieler zum Anderen)
+# Kredite 
+(Leihen von Geld von einem Spieler zum Anderen)
 //TODO
