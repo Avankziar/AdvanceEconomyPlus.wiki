@@ -48,7 +48,7 @@ Grundbefehle sind Befehle, die den Grund jedes Economyplugin sind, sowie auch ni
 /money loggersettings other [Spielername] &f| Öffnet die Gui eines anderen Spielers. Funktioniert nur, wenn der Spieler aktiv ein Gui geöffnet hat.
 ### text
 /money loggersettings text <Text...> &f| Texteditor für bestimmte Parameter der Gui. Nur benutzbar, wenn die GUI einen dazu auffordert.
-## Daueraufträge
-
-## Kredite
-Ist noch in der Entwicklung^^
+# Daueraufträge (Sich wiederholende Überweisungen mit gleichem Betrag und gleichem Empfänger) (Zurzeit nur für Spieler zu Spieler Überweisungen)
+//TODO
+# Kredite (Leihen von Geld von einem Spieler zum Anderen)
+//TODO
