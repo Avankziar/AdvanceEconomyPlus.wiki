@@ -9,7 +9,7 @@ Unter Spielerkonten versteht man das Geld, "was der Spieler am Körper trägt". 
 Ist Geplant in Built 4.
 
 ## ActionLogger
-Der per Aktion agierende Logger, ist eine Transaktionshistorie. Er registriert alle Transaktionen. Das heißt, wenn etwas intern im Plugin überwiesen, abgezogen ect. wird, wird dies protokolliert. Externe Plugins, welche am anderen Ende der internen Abläufe sind, müssen entweder von AEP selbst implementiert sein oder diese machen es selbst. Dafür gibt es eine interne AEP Schnittstelle, welche mit CustomEvents gehandelt wird. Mehr [hier](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/Logger-Action-&-Trend-Deutsch).
+Der per Aktion agierende Logger, ist eine Transaktionshistorie. Er registriert alle Transaktionen. Das heißt, wenn etwas intern im Plugin überwiesen, abgezogen ect. wird, wird dies protokolliert. Externe Plugins, welche am anderen Ende der internen Abläufe sind, müssen entweder von AEP selbst implementiert sein oder diese machen es selbst. Dafür gibt es eine interne AEP Schnittstelle, welche mit CustomEvents gehandelt wird. Mehr [hier](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/Deutsch-Logger-Action-&-Trend).
 Der Actionlogger bietet aber noch mehr. Durch die sogenannten LoggerSettings-Gui kann man den Log ganz spezifisch absuchen.
 
 ## TrendLogger
