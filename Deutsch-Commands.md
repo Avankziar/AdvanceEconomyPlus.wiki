@@ -28,7 +28,7 @@ Der Befehl zeigt das eigene Spielerkonto und wieviel sich darauf befindent.
 /money give <Spielername> <Betrag> <CustomSender> <CustomAuftraggeber> [Notiz] | Überweist den Betrag auf das Spielerkonto. CustomSender ist ein FakeSpieler, dieser kann alles mögliche sein. CustomAuftraggeber das gleiche. Notiz ünterstützt auch ColorCode (&c etc.) 
 ## pay
 /money pay <Spielername> <Betrag> [Notiz] &f| Zahlt dem Spieler den Betrag. Notiz ünterstützt auch ColorCode (&c etc.) 
-### set
+## set
 /money set <Spielername> <Betrag> <customEmpfänger> <customAuftraggeber> [Notiz] &f| Setzt das Guthaben des Spielers auf den gewünschten Betrag. Siehe /money give für Custom...
 ## take
 /money take <Spielername> <Betrag> <customEmpfänger> <customAuftraggeber> [Notiz] &f| Zieht den Betrag vom Spielerkonto ab. Siehe /money give für Custom...
