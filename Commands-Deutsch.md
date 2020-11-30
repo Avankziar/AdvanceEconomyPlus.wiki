@@ -1,8 +1,7 @@
-# Deutsch
 Um über Befehle zu reden, so muss man erstmal wissen, dass dieses Plugin einen sogenannten CommandTree, Befehlsbaum, nutzt. Dieser CommandTree ist dafür da, dass alle Befehle wie ein Baum, von unten nach oben sich aufspaltet. Dabei bildet der Stamm den eigentlichen Befehl, bspw. /money.
 
 Danach folgt das erste Argument, welches weitere Argumente beinhalten kann, welche wiedermal weiter/andere Argumente beinhaltet etc.
-Dadurch dass genauso aufgebaut ist, nutzte ich eine Yaml-Datei, die "commandy.yml", welche sämtliche Befehle, zugehörige Permissions, Ingame-Vorschläge und Erklärungen (Auf Englisch) beinhaltet. **Alle Variabeln sind vollständig abänderbar!** Bedeutet im Klartext, ihr könnt die Befehle, Permission etc. alle umbenennen, um sie nach euren Vorstellungen zu ändern.
+Dadurch dass genauso aufgebaut ist, nutzte ich eine Yaml-Datei, die "commands.yml", welche sämtliche Befehle, zugehörige Permissions, Ingame-Vorschläge und Erklärungen (Auf Englisch) beinhaltet. <br>**Alle Variabeln sind vollständig abänderbar!** <br>Bedeutet im Klartext, ihr könnt die Befehle, Permission etc. alle umbenennen, um sie nach euren Vorstellungen zu ändern.
 
 Was nun folgt ist die "commands.yml" im Grundzustand mit den erweiterten Erklärungen.
 
@@ -24,61 +23,32 @@ Der Befehl zeigt das eigene Spielerkonto und wieviel sich darauf befindent.
 ## Grundbefehle
 Grundbefehle sind Befehle, die den Grund jedes Economyplugin sind, sowie auch nicht irgendwo anderes unterzubringen sind.
 ### freeze
-Friert das Konto einens Spielers ein. Nichts kann dann von diesem Konto überwiesen sowie erhalten werden.
+/money freeze <Spielername> | Friert das Spielerkonto ein oder gibt es frei. Kann zu Problemen führen, wenn andere Plugins mit Economy-Anbindung "unzureichend" programmiert sind.
 ### give
-Gibt dem Spieler den angegebenen Betrag auf sein Konto, von der Void(Nichts) aus. Heißt Geld wird generiert. Optional kann man eine Notiz anhängen, mit Farbcode Unterstützung.
-//TODO
+/money give <Spielername> <Betrag> <CustomSender> <CustomAuftraggeber> [Notiz] | Überweist den Betrag auf das Spielerkonto. CustomSender ist ein FakeSpieler, dieser kann alles mögliche sein. CustomAuftraggeber das gleiche. Notiz ünterstützt auch ColorCode (&c etc.) 
 ### pay
-Überweist dem angegebenen Spieler den angegebenen Betrag von dein eigenem Konto. Optional kann man eine Notiz anhängen, mit Farbcode Unterstützung.
+/money pay <Spielername> <Betrag> [Notiz] &f| Zahlt dem Spieler den Betrag. Notiz ünterstützt auch ColorCode (&c etc.) 
 ### set
-Setzt dem angegebenen Spieler seinen Kontostand auf den angegeben Betrag. Optional kann man eine Notiz anhängen, mit Farbcode Unterstützung.
+/money set <Spielername> <Betrag> <customEmpfänger> <customAuftraggeber> [Notiz] &f| Setzt das Guthaben des Spielers auf den gewünschten Betrag. Siehe /money give für Custom...
 ### take
-Nimmt dem Spieler den angegebenen Betrag von seinem Konto ab, in die Void(Nichts) hinein. Heißt Geld wird aus dem System genommt. Optional kann man eine Notiz anhängen, mit Farbcode Unterstützung.
+/money take <Spielername> <Betrag> <customEmpfänger> <customAuftraggeber> [Notiz] &f| Zieht den Betrag vom Spielerkonto ab. Siehe /money give für Custom...
 ### toggle
-Stellt ein, ob man über Geldspezifischen Dinge eine Nachricht bekommen möchte.
+/money toggle &f| Schaltet Nachrichten aus und ein, die als Überweisung auf euer Spielerkonto eingehen.
 ### top
-Zeigt Betragsabsteigend alle Kontostände an. Seitenbasiert mit "Vor und Nächste Seite" klickbare Chatzeile.
-## Action Log
-Hier dreht sich alles um den [ActionLogger](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/Logger-Action-&-Trend). Damit ist die Aktionbasierte Handlung mit Geld gemeint. Bspw. man überweist etwas, bekommt was überwiesen etc.
-### action
-Zwischenbefehl zum Zweck der Verzeigung.
-#### log
-Zeigt vom Spieler alle Aktionbasierenden Logeinträge Chronologisch absteigend. Also Neueste zuerest.
-### filteractionlog
-Ein Zwischenbefehl um eine weitere Verzweigung zu ermöglichen. Hat keinen sonstigen Zweck.
-Alle weiteren Argument in dieser Kategorie beziehen sich darauf.
-#### between
-Zeigt alle Logeinträge an, welche sich zwischen den beiden Beträgen bewegen. Neueste zuerst.
-#### comment
-Zeigt alle Logeinträge an, welche das Spezifische Suchwort in der Notiz enthalten. Neueste zuerst.
-#### commentasc
-Zeigt alle Logeinträge an, welche das Spezifische Suchwort in der Notiz enthalten. Beträge aufsteigen.
-#### commentdesc
-Zeigt alle Logeinträge an, welche das Spezifische Suchwort in der Notiz enthalten. Beträge absteigen.
-#### from
-Zeigt alle Logeinträge an, welche das Spezisische Suchwort als Überweiser enthält. Neueste Zuerst.
-#### greaterthan
-Zeigt alle Logeinträge an, wo der Betrag größer als der angegebene Betrag ist. Neueste Zuerst.
-#### lessthan
-Zeigt alle Logeinträge an, wo der Betrag kleiner als der angegebene Betrag ist. Neueste Zuerst.
-#### orderer
-Zeigt alle Logeinträge an, welche das Spezisische Suchwort als Orderer(Auftraggeber) enthält. Neueste Zuerst.
-#### sortasc
-Im Prinzip genau wie der actionlog befehl, nur hier Betrag aufsteigen.
-#### sortdesc
-Im Prinzip genau wie der actionlog befehl, nur hier Betrag absteigen.
-#### to
-Zeigt alle Logeinträge an, welche das Spezisische Suchwort enthält, wer das Geld erhalten hat. Neueste Zuerst.
-## Trend
-#### trend
-Zwischenbefehl, ist nur dafür da um eine weitere Verzweigung zu ermöglichen. Diagram, Grafic und log gehören zu dieser Verzweigung.
-#### diagram
-Ein Ingame-Chat Block-Diagramm, welches mit relativen Zahlen arbeitet sowie ChatHover für die genauen Zahlen verwendet. Nur registrierte Tage kann das Diagramm anzeigen und bis zu 10 Tage.
-#### grafic
-Ein Ingame-Chat Punkt-Grafik, welches mit absoluten Zahlen arbeitet. Nur registrierte Tage kann die Grafic anzeigen und bis zu 25.
-#### log
-Das Equivalent zum Action log, nur dieser summiert alle Werte pro Tag zusammen. Dabei listet es den Anfangs- und den Endwert des Tages auf.
+/money top [Seitenzahl] &f| Zeigt die Liste der bestbetuchten Spieler an.
+## ActionLog
+/money actionlog [Seitenzahl] [Spielername] &f| Zeigt direkt den Aktionlog bei den aktuellen Einstellungen. Dies ist ein Shortcut Befehl zu /money loggersettings
+## TrendLog
+/money trendlog [Seitenzahl] [Spielername] &f| Zeigt direkt den Trendlog bei den aktuellen Einstellungen. Dies ist ein Shortcut Befehl zu /money loggersettings
+## LoggerSettings
+/money loggersettings &f| Öffnet die Gui und mit angegebenen Argumenten gibt es die Daten in Form von Log, Diagram etc. aus.
+### gui
+/money loggersettings gui [Spielername] [Seitenzahl] [Methode] &f| Öffnet die Gui und mit angegebenen Argumenten gibt es die Daten in Form von Log, Diagram etc. aus. Dieser Befehl ist eher für Admin und intern für das Plugin selbst interessant.
+### other
+/money loggersettings other [Spielername] &f| Öffnet die Gui eines anderen Spielers. Funktioniert nur, wenn der Spieler aktiv ein Gui geöffnet hat.
+### text
+/money loggersettings text <Text...> &f| Texteditor für bestimmte Parameter der Gui. Nur benutzbar, wenn die GUI einen dazu auffordert.
 ## Daueraufträge
-Ist noch in der Entwicklung^^
+
 ## Kredite
 Ist noch in der Entwicklung^^
