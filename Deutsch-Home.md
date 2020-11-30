@@ -1,6 +1,20 @@
 AdvancedEconomyPlus, oder AEP, genannt, ist ein Economy Plugin. Es simuliert eine Währung für Spieler in Minecraft. Dabei kann man den Währungsnamen sowie das Startgeld natürlich selbst bestimmen.<br>
 **Achtung! Das Plugin benötigt Mysql und das Plugin Vault!**
 
+# Features
+* Alsolute Grundbefehle, wie pay, take etc.
+* Alle Grundmechaniken, bis auf Action- & Trendlogger sind abschaltbar.
+* Plugin untersützt intern ChestShop, JobsReborn, Headdatabase und QuickShop(Build 3).
+* Die vielen statistischen und analytischen Chatausgaben, bspw Diagramme oder Grafiken.
+* Jeder Befehl und Permission ist variabel einstellbar.
+* Eine API für das Action- & Trendloggersystem. Einfach per Bukkit das jeweilige Event rufen.
+* Insgesamt bis zu ca. 500 Sprachen werden unterstützt (ISO 639-2B). Von Haus aus sind immer Deutsch und Englisch mit dabei.
+* Man kann als Strafe das Konto eines Spielers einfrieren.
+
+# Future Feature
+* Bankkontosystem (Build 4)
+* Vault/Tresorsystem
+
 # Grundmechaniken
 ## Spielerkonten
 Unter Spielerkonten versteht man das Geld, "was der Spieler am Körper trägt". Der Grundbefehl ist im /money (Default). Spieler können einandere Geld überweisen, auch wird über diese Mechanik größtenteils alle Interne geldtechnische Abläufe bearbeitet. Also wenn etwa über Jobs oder durch Vote Geld herein kommt, so wird das intern geregelt.
@@ -46,17 +60,3 @@ Das Plugin wird dann nach der Ratenwiederholungszeit versuchen die Raten zu übe
 Wenn alle Stricke reißen, können Admins dem Krediteigentümer den Restbetrag durch den Server zurückzahlen.<br>
 Natürlich kann man als Kreditnehmer seine Schulden vorher Zurückzahlen, jedoch ändern sich die Zinsen dadurch nicht. Auch kann man Kredite pausieren und erlassen. Durch das Erlassen verwirkt sich der Krediteigentümer jedoch die Möglichkeit, den Kredit zu reaktivieren.<br>
 Und letztlich kann ein Krediteigentümer, den Besitzstatus weiter geben sodass ein anderer Spieler die zukünftigen Schulden einnimmt.
-
-# Features
-* Alsolute Grundbefehle, wie pay, take etc.
-* Alle Grundmechaniken, bis auf Action- & Trendlogger sind abschaltbar.
-* Plugin untersützt intern ChestShop, JobsReborn, Headdatabase und QuickShop(Build 3).
-* Die vielen statistischen und analytischen Befehle.
-* Jeder Befehl und Permission ist variabel einstellbar.
-* Eine API für das Action- & Trendloggersystem. Einfach per Bukkit das jeweilige Event rufen.
-* Insgesamt bis zu 11 Sprachen werden unterstützt. Von Haus aus sind immer Deutsch und Englisch mit dabei.
-* Man kann als Strafe das Konto eines Spielers einfrieren.
-
-# Future Feature
-* Bankkontosystem (Build 4)
-* Vault/Tresorsystem
