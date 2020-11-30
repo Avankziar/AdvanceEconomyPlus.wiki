@@ -18,7 +18,7 @@ Der pro Tag agierende Logger, ist ebenso eine Transaktionshistorie. Dieser Logge
 Der Trendlogger bietet auch noch mehr. Der Trendlog ermöglicht eine Visuelle Ansicht aller Trendverläufe, per Diagramm (Relative Zahlen) und per Grafik (absolute Zahlen).
 
 ## LoggerSettings-Gui (mit Build 4)
-Ob Action- oder Trendlog, beide kann man in der LoggerSettings-Gui so einstellen, dass es nach spezifischen Einstellungen filtert.</br>
+Ob Action- oder Trendlog, beide kann man in der LoggerSettings-Gui so einstellen, dass es nach spezifischen Einstellungen filtert.<br>
 ![Das Gui ansich](https://www.spigotmc.org/attachments/loggersettings-jpg.573784/?temp_hash=e9b251080ea0b75bc116644d369c3f97)
 
 Das Gui ist unterteilt in verschiedene Parameter.
