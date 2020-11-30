@@ -1,5 +1,5 @@
 Welcome to the AdvanceEconomyPlus wiki!
 
-For English => https://github.com/Avankziar/AdvanceEconomyPlus/wiki/Home-English
+For English => https://github.com/Avankziar/AdvanceEconomyPlus/wiki/English-Home
 
-Für Deutsch => https://github.com/Avankziar/AdvanceEconomyPlus/wiki/Home-Deutsch
+Für Deutsch => https://github.com/Avankziar/AdvanceEconomyPlus/wiki/Deutsch-Home
