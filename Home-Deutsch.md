@@ -36,6 +36,17 @@ Schwarzeichentüre : Chatausgabe Grafik<br><br>
 
 ![Die Beschreibung von Minimum-Parameter als Beispiel](https://www.spigotmc.org/attachments/loggersettings-min-jpg.573783/?temp_hash=e9b251080ea0b75bc116644d369c3f97)<br>
 
+## Daueraufträge (mit Build 4)
+Daueraufträge sind genau das, wo nach es sich anhört. Man erstellt einen Dauerauftrag, setzt einen Sender um Empfänger ein, den Betrag, in welchem Zeitrahmen sich die Überweisung wiederholen soll und das Startdatum. Sobald das Startdatum gesetzt ist, wird der Dauerauftrag gespeichert.
+
+## Kredite (mit Build 4)
+Spieler können durch das Plugin anderen Spieler Kredite vergeben. Dabei wird in den Krediten der eigentliche Betrag des Kredits, die Ratenzahlung, den prozentualen Zinssatz, Sender und Empfänger, Ratenwiederholungszeiten sowie Start- und Enddatum.<br>
+Um einen Kredit anzunehmen, muss der Kreditersteller dem zukünftigen Kreditnehmer dieses senden. Dieser muss dann aktiv diesen bestätigen. Er kann aber auch ablehnen. Bei Zustimmung, wird der eigentliche Kreditbetrag direkt überwiesen.
+Das Plugin wird dann nach der Ratenwiederholungszeit versuchen die Raten zu überweisen. Sollte das Enddatum überschritten werden, wird das Plugin versuchen, den Restbetrag auf einen Schlag zu überweisen. Sollte dies nicht gelingen, so wird nun ab jetzt, jeder Kontoeingang des Kreditnehmers sofort zu dem Krediteigentümer weitergeleitet. Neben dieser Sicherheitsfunktion haben die Admins noch die Funktion, Kreditenehmerstatus auf andere Spieler (bspw. 2. Accounts) zu übertragen, sodass sich Spieler den Schulden nicht entziehen können.<br>
+Wenn alle Stricke reißen, können Admins dem Krediteigentümer den Restbetrag durch den Server zurückzahlen.<br>
+Natürlich kann man als Kreditnehmer seine Schulden vorher Zurückzahlen, jedoch ändern sich die Zinsen dadurch nicht. Auch kann man Kredite pausieren und erlassen. Durch das Erlassen verwirkt sich der Krediteigentümer jedoch die Möglichkeit, den Kredit zu reaktivieren.<br>
+Und letztlich kann ein Krediteigentümer, den Besitzstatus weiter geben sodass ein anderer Spieler die zukünftigen Schulden einnimmt.
+
 # Features
 * Alsolute Grundbefehle, wie pay, take etc.
 * Alle Grundmechaniken, bis auf Action- & Trendlogger sind abschaltbar.
@@ -48,6 +59,4 @@ Schwarzeichentüre : Chatausgabe Grafik<br><br>
 
 # Future Feature
 * Bankkontosystem
-* Kredite
-* Daueraufträge
 * Vault/Tresorsystem
