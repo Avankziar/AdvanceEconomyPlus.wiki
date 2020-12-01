@@ -31,7 +31,8 @@ Der pro Tag agierende Logger, ist ebenso eine Transaktionshistorie. Dieser Logge
 Der Trendlogger bietet auch noch mehr. Der Trendlog ermöglicht eine Visuelle Ansicht aller Trendverläufe, per Diagramm (Relative Zahlen) und per Grafik (absolute Zahlen).
 
 ## LoggerSettings-Gui (mit Build 3)
-Ob Action- oder Trendlog, beide kann man in der LoggerSettings-Gui so einstellen, dass es nach spezifischen Einstellungen filtert.<br><br>
+Ob Action- oder Trendlog, beide kann man in der LoggerSettings-Gui so einstellen, dass es nach spezifischen Einstellungen filtert.<br>
+Mehr dazu [hier](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/Deutsch-Logger-Action-&-Trend#loggersettings)<br>
 
 ## Daueraufträge (mit Build 3)
 Daueraufträge sind genau das, wo nach es sich anhört. Man erstellt einen Dauerauftrag, setzt einen Sender um Empfänger ein, den Betrag, in welchem Zeitrahmen sich die Überweisung wiederholen soll und das Startdatum. Sobald das Startdatum gesetzt ist, wird der Dauerauftrag gespeichert.
