@@ -6,6 +6,7 @@ AdvancedEconomyPlus, oder AEP, genannt, ist ein Economy Plugin. Es simuliert ein
 * Alle Grundmechaniken, bis auf Action- & Trendlogger sind abschaltbar.
 * Plugin untersützt intern ChestShop, JobsReborn, Headdatabase und QuickShop(Build 3).
 * Die vielen statistischen und analytischen Chatausgaben, bspw Diagramme oder Grafiken.
+* Aktions- und Trendlog kann über 2 Schritte in Excel exportiert werden.
 * Jeder Befehl und Permission ist variabel einstellbar.
 * Eine API für das Action- & Trendloggersystem. Einfach per Bukkit das jeweilige Event rufen.
 * Insgesamt bis zu ca. 500 Sprachen werden unterstützt (ISO 639-2B). Von Haus aus sind immer Deutsch und Englisch mit dabei.
