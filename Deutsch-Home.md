@@ -17,6 +17,17 @@ AdvancedEconomyPlus, oder AEP, genannt, ist ein Economy Plugin. Es simuliert ein
 * Vault/Tresorsystem
 
 # Grundmechaniken
+## CommandTree
+Der CommandTree ist dafür da, dass alle Befehle wie ein Baum, von unten nach oben sich aufspaltet. Dabei bildet der Stamm den eigentlichen Befehl, bspw. /money.<br>
+Danach folgt das erste Argument, welches weitere Argumente beinhalten kann, welche wiedermal weiter/andere Argumente beinhaltet etc. Dadurch dass genauso aufgebaut ist, nutzte ich eine Yaml-Datei, die "commands.yml", welche sämtliche Befehle, zugehörige Permissions, Ingame-Vorschläge und Erklärungen (Auf Englisch) beinhaltet.<br>
+Alle Variabeln sind vollständig abänderbar!
+
+## YamlManager & Sprachunterstützung
+Der YamlManager sorgt dafür, dass am Anfang erstmal alles richtig in die Yaml Dateien reingeschrieben wird. (Wie es vorher auch war). Nun aber wird dieser auch versuchen, fehlende Yamlpfade zu ergänzen. Bedeutet bei Updates muss fast gar nicht mehr die Yamls neugeneriert werden.<br>
+Dazu unterstützt das Plugin nun bis zu 450 Sprachen nach der ISO 639-2B Form. Siehe [hier] (https://en.wikipedia.org/wiki/List_of_ISO_639-2_codes). Dabei darauf achten das, falls ein '*' angegeben ist, dies zu nehmen ist.
+
+Hier sind alle unterstützte Sprachen auf einem Bild => https://www.spigotmc.org/attachments/iso639-2b-jpg.574602/
+
 ## Spielerkonten
 Unter Spielerkonten versteht man das Geld, "was der Spieler am Körper trägt". Der Grundbefehl ist im /money (Default). Spieler können einandere Geld überweisen, auch wird über diese Mechanik größtenteils alle Interne geldtechnische Abläufe bearbeitet. Also wenn etwa über Jobs oder durch Vote Geld herein kommt, so wird das intern geregelt.
 
