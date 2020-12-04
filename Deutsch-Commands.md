@@ -27,11 +27,11 @@ Der Befehl zeigt das eigene Spielerkonto und wieviel sich darauf befindent.
 ## give
 /money give <Spielername> <Betrag> <CustomSender> <CustomAuftraggeber> [Notiz] | Überweist den Betrag auf das Spielerkonto. CustomSender ist ein FakeSpieler, dieser kann alles mögliche sein. CustomAuftraggeber das gleiche. Notiz ünterstützt auch ColorCode (&c etc.) 
 ## pay
-/money pay <Spielername> <Betrag> [Notiz] &f| Zahlt dem Spieler den Betrag. Notiz ünterstützt auch ColorCode (&c etc.) 
+/money pay <Spielername> <Betrag> [Notiz] | Zahlt dem Spieler den Betrag. Notiz ünterstützt auch ColorCode (&c etc.) 
 ## set
-/money set <Spielername> <Betrag> <customEmpfänger> <customAuftraggeber> [Notiz] &f| Setzt das Guthaben des Spielers auf den gewünschten Betrag. Siehe /money give für Custom...
+/money set <Spielername> <Betrag> <customEmpfänger> <customAuftraggeber> [Notiz] | Setzt das Guthaben des Spielers auf den gewünschten Betrag. Siehe /money give für Custom...
 ## take
-/money take <Spielername> <Betrag> <customEmpfänger> <customAuftraggeber> [Notiz] &f| Zieht den Betrag vom Spielerkonto ab. Siehe /money give für Custom...
+/money take <Spielername> <Betrag> <customEmpfänger> <customAuftraggeber> [Notiz] | Zieht den Betrag vom Spielerkonto ab. Siehe /money give für Custom...
 ## toggle
 /money toggle &f| Schaltet Nachrichten aus und ein, die als Überweisung auf euer Spielerkonto eingehen.
 ## top
@@ -39,18 +39,19 @@ Der Befehl zeigt das eigene Spielerkonto und wieviel sich darauf befindent.
 ## ActionLog
 /money actionlog [Seitenzahl] [Spielername] &f| Zeigt direkt den Aktionlog bei den aktuellen Einstellungen. Dies ist ein Shortcut Befehl zu /money loggersettings
 ## TrendLog
-/money trendlog [Seitenzahl] [Spielername] &f| Zeigt direkt den Trendlog bei den aktuellen Einstellungen. Dies ist ein Shortcut Befehl zu /money loggersettings
+/money trendlog [Seitenzahl] [Spielername] | Zeigt direkt den Trendlog bei den aktuellen Einstellungen. Dies ist ein Shortcut Befehl zu /money loggersettings
 ## LoggerSettings
 /money loggersettings &f| Öffnet die Gui und mit angegebenen Argumenten gibt es die Daten in Form von Log, Diagram etc. aus.
 ### gui
-/money loggersettings gui [Spielername] [Seitenzahl] [Methode] &f| Öffnet die Gui und mit angegebenen Argumenten gibt es die Daten in Form von Log, Diagram etc. aus. Dieser Befehl ist eher für Admin und intern für das Plugin selbst interessant.
+/money loggersettings gui [Spielername] [Seitenzahl] [Methode] | Öffnet die Gui und mit angegebenen Argumenten gibt es die Daten in Form von Log, Diagram etc. aus. Dieser Befehl ist eher für Admin und intern für das Plugin selbst interessant.
 ### other
-/money loggersettings other [Spielername] &f| Öffnet die Gui eines anderen Spielers. Funktioniert nur, wenn der Spieler aktiv ein Gui geöffnet hat.
+/money loggersettings other [Spielername] | Öffnet die Gui eines anderen Spielers. Funktioniert nur, wenn der Spieler aktiv ein Gui geöffnet hat.
 ### text
-/money loggersettings text <Text...> &f| Texteditor für bestimmte Parameter der Gui. Nur benutzbar, wenn die GUI einen dazu auffordert.
+/money loggersettings text <Text...> | Texteditor für bestimmte Parameter der Gui. Nur benutzbar, wenn die GUI einen dazu auffordert.
 # Daueraufträge 
 (Sich wiederholende Überweisungen mit gleichem Betrag und gleichem Empfänger) (Zurzeit nur für Spieler zu Spieler Überweisungen)
-//TODO
+## Grundbefehl
+/standingorder [Seitenzahl] [Spielername] | Zeigt deine Daueraufträge an.
 # Kredite 
 (Leihen von Geld von einem Spieler zum Anderen)
 //TODO
