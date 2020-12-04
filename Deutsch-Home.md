@@ -24,7 +24,7 @@ Alle Variabeln sind vollständig abänderbar!
 
 ## YamlManager & Sprachunterstützung
 Der YamlManager sorgt dafür, dass am Anfang erstmal alles richtig in die Yaml Dateien reingeschrieben wird. (Wie es vorher auch war). Nun aber wird dieser auch versuchen, fehlende Yamlpfade zu ergänzen. Bedeutet bei Updates muss fast gar nicht mehr die Yamls neugeneriert werden.<br>
-Dazu unterstützt das Plugin nun bis zu 450 Sprachen nach der ISO 639-2B Form. Siehe [hier] (https://en.wikipedia.org/wiki/List_of_ISO_639-2_codes). Dabei darauf achten das, falls ein '*' angegeben ist, dies zu nehmen ist.
+Dazu unterstützt das Plugin nun bis zu 450 Sprachen nach der ISO 639-2B Form. Siehe [hier](https://en.wikipedia.org/wiki/List_of_ISO_639-2_codes). Dabei darauf achten das, falls ein '*' angegeben ist, dies zu nehmen ist.
 
 Hier sind alle unterstützte Sprachen auf einem Bild => https://www.spigotmc.org/attachments/iso639-2b-jpg.574602/
 
