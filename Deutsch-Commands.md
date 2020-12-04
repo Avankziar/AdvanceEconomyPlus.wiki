@@ -35,9 +35,9 @@ Der Befehl zeigt das eigene Spielerkonto und wieviel sich darauf befindent.
 ## toggle
 /money toggle &f| Schaltet Nachrichten aus und ein, die als Überweisung auf euer Spielerkonto eingehen.
 ## top
-/money top [Seitenzahl] &f| Zeigt die Liste der bestbetuchten Spieler an.
+/money top [Seitenzahl] | Zeigt die Liste der bestbetuchten Spieler an.
 ## ActionLog
-/money actionlog [Seitenzahl] [Spielername] &f| Zeigt direkt den Aktionlog bei den aktuellen Einstellungen. Dies ist ein Shortcut Befehl zu /money loggersettings
+/money actionlog [Seitenzahl] [Spielername] | Zeigt direkt den Aktionlog bei den aktuellen Einstellungen. Dies ist ein Shortcut Befehl zu /money loggersettings
 ## TrendLog
 /money trendlog [Seitenzahl] [Spielername] | Zeigt direkt den Trendlog bei den aktuellen Einstellungen. Dies ist ein Shortcut Befehl zu /money loggersettings
 ## LoggerSettings
