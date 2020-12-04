@@ -52,6 +52,24 @@ Der Befehl zeigt das eigene Spielerkonto und wieviel sich darauf befindent.
 (Sich wiederholende Überweisungen mit gleichem Betrag und gleichem Empfänger) (Zurzeit nur für Spieler zu Spieler Überweisungen)
 ## Grundbefehl
 /standingorder [Seitenzahl] [Spielername] | Zeigt deine Daueraufträge an.
+## Amount
+/standingorder amount <Betrag> | Setzt den Betrag für ein noch wartenden Dauerauftrag.
+## Cancel
+/standingorder cancel | Bricht den noch wartenden Dauerauftrag ab.
+## Create
+/standingorder create <name> <Sender> <Empfänger> | Erstellt einen wartenden Dauerauftrag. Durch weitere Einstellung wird dieser finalisiert.
+## Delete
+/standingorder delete <id> | Löscht den schon existierenden Dauerauftrag.
+## Info
+/standingorder info [id] | Zeigt alle Info zu einem Dauerauftrag an. Bei keiner Angabe, zeigt es den noch wartenden Dauerauftrag.
+## List
+/standingorder list [Seitenzahl] | Listet alle Daueraufträge von allen Spielern auf.
+## Pause
+/standingorder pause <ID> | Pausiert den Dauerauftrag. Falls er vorher abgebrochen wurde, setzte er den Status zurück.
+## RepeatingTime
+/standingorder repeatingtime <dd-HH:mm Wert> | Setzt eine Wiederholungsvariable, welche im dd-HH:mm Format geschrieben werden muss.
+## StartTime
+/standingorder starttime <dd.MM.yyyy-HH:mm Wert> | Setzt das Startdatum. Es müssen vorher alle anderen Eigenschaften gesetzt sein, denn dieser Befehl startet auch gleichzeitig den Dauerauftrag!
 # Kredite 
 (Leihen von Geld von einem Spieler zum Anderen)
 //TODO
