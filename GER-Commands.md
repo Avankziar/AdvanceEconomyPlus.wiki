@@ -72,4 +72,35 @@ Der Befehl zeigt das eigene Spielerkonto und wieviel sich darauf befindent.
 /standingorder starttime <dd.MM.yyyy-HH:mm Wert> | Setzt das Startdatum. Es müssen vorher alle anderen Eigenschaften gesetzt sein, denn dieser Befehl startet auch gleichzeitig den Dauerauftrag!
 # Kredite 
 (Leihen von Geld von einem Spieler zum Anderen)
-//TODO
+## Grundbefehl
+/loan [Seitenzahl] [Spielername] | Zeigt deine Kredite an.
+## Accept
+/loan accept [bestätigen] | Akzeptiert einen Kreditvorschlag. Achtung! Der Term [bestätigen] kann in der Sprachdatei geändert werden!
+## Amount
+/loan amount <gesamtbetrag> <ratenbetrag> <zinzen in %> | Setzt für den Gesamtbetrag, Ratenbetrag und die Zinsen für einen Kredit, welcher sich noch in Bearbeitung befindet.
+## Cancel
+/loan cancel | Bricht die Krediterstellung ab.
+## Create
+/loan create <Name> <Sender> <Empfänger> | Erstellt einen Kreditvorschlag.
+## Info
+/loan info [id] | Zeigt alle Infos zu allen Krediten an. Ohne Id, wird der Kreditvorschlag angezeigt.
+## Inherit
+/loan inherit <id> <Spielername> | Lässt den Spieler den Kredit erben. Somit muss er nun zahlen. Adminbefehl um bei Betrugsfall mit einem 2. Account, diesen dann zu belasten.
+## List
+/loan list [Seitenzahl] | Zeigt seitenbasiert alle Kredite als Liste.
+## Pause
+/loan pause <id> | Pausiert oder nimmt die Zahlungen des Kredits wieder auf. Nur für den Krediteigentümer möglich!
+## Payback
+/loan payback <id> | Zahlt dem Spieler den Rest des Kredites zurück als Admin.
+## Reject
+/loan reject | Lehnt einen Kreditvorschlag ab.
+## Remit
+/loan remit <id> &f| Der Restbetrag des Kredits wird erlassen. Erlassene Kredite können nicht mehr wieder aufgenommen werden.
+## Repay
+/loan repay <id> <Betrag> | Zahlt einen Betrag vom Kredit ab.
+## Send
+/loan send <spielername> | Sendet einen Kreditvorschlag einem Spieler.
+## Time
+/loan time <startdatum|dd.MM.yyyy-HH:mm> <entdatum|dd.MM.yyyy-HH:mm> <ratenzyklus|dd-HH:mm> | Setzt die Zeiten für den Kreditvorschlag.
+## Transfer
+/loan transfer <id> <Spielername> | Überträgt den Eigentümerstatus und Rückzahlrecht an den Spieler.
