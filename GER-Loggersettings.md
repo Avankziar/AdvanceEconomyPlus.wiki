@@ -1,5 +1,5 @@
 Das Loggersetting ist die Möglichkeit, Aktionslog und Trendlog nach bestimmten Einstellungen zu filtern.<br>
-Standartmäßig ruft man den Loggersetting per /money loggersetting auf.<br>
+Standartmäßig ruft man den Loggersetting per **/money loggersetting** auf.<br>
 Falls nur der normale Aktionlog oder Trendlog aufgerufen werden soll, gibt es die Shortcuts **/money actionlog** und **/money trendlog**.
 
 # Das Menu
@@ -8,6 +8,15 @@ Das Menu des Loggersettings sieht so aus.<br>
 In den folgenden Erklärungen, werden die Standart-Icons genommen. Es kann deswegen von Ihrem Menu abweichen.
 
 ## Standarttasten
+Um pro Icon (Item in dem Menu) mehrere Aktionen zuzulassen wurden Standarttasten eingeführt.<br>
+Dabei gibt es:
+* Linke Maustaste sowie Rechte Maustaste
+* Shift + Linke oder Rechte Maustaste
+* Q
+* Strg + Q
+Dabei sind die Maustasten (meist) immer gegenseitig. Bedeutet Links und Shift + Links sind immer Gegenteilig.
+Q (Und dabei ist die Standdartauswahl für das Droppen von Items in Minecraft gemeint) bedeutet, dass man den Parameter, auf welchen man klickt zurücksetzten will.
+Strg + Q (Standdartauswahl für das Droppen eines vollen Stacks Items in MC) bedeutet, man setzt **ALLE** Parameter auf ihren Standartwert zurück.
 
 # Auf- oder Absteigend sowie ID oder Betrags-Parameter
 ![LS-Abfolge](https://user-images.githubusercontent.com/48923414/103367214-d5721100-4ac4-11eb-99a6-73afc8332191.JPG)<br>
@@ -26,16 +35,16 @@ Hierbei gilt natürlich, umso präziser umso besser.
 # Minimum Parameter
 ![LS-Min](https://user-images.githubusercontent.com/48923414/103367247-eae73b00-4ac4-11eb-87ad-698862d1a241.JPG)<br>
 Der Minimum Parameter gibt eine Zahl an, welche als Minimum für die Sortierung "Kleiner als", "Zwischen" und "Kleiner als relativer Betrag" genommen wird.<br>
-Die "Kleiner Als"-Sortierung ist für den Aktionslog. Hierbei gibt es keinen Maximum Parameter Angabe. Der Sortierung schaut also nach allen Einträgen, welche kleiner als den angegebenen Betrag sind.
-Die "Zwischen"-Sortierung ist für den Aktions- und Trendlog. Hierbei gibt es einen Maximum Parameter somit sucht es nach allen Einträgen, die zwischen Min und Max liegen.
-Die "Kleiner als relativer Betrag" ist für den Trendlog. Der relative Betrag ist die Betragsänderung (Ohne negativ Zeichen) vom Tag selbst. Somit sucht es alle Beträge raus, welche am Tag weniger als den angegebenen Betrag sich geändert hat.
+Die **"Kleiner Als"**-Sortierung ist für den Aktionslog. Hierbei gibt es keinen Maximum Parameter Angabe. Der Sortierung schaut also nach allen Einträgen, welche kleiner als den angegebenen Betrag sind.
+Die **"Zwischen"**-Sortierung ist für den Aktions- und Trendlog. Hierbei gibt es einen Maximum Parameter somit sucht es nach allen Einträgen, die zwischen Min und Max liegen.
+Die **"Kleiner als relativer Betrag"** ist für den Trendlog. Der relative Betrag ist die Betragsänderung (Ohne negativ Zeichen) vom Tag selbst. Somit sucht es alle Beträge raus, welche am Tag weniger als den angegebenen Betrag sich geändert hat.
 
 # Maximum Parameter
 ![LS-Max](https://user-images.githubusercontent.com/48923414/103367256-f0448580-4ac4-11eb-8c19-97fd66a98cf5.JPG)<br>
 Der Maximum Parameter gibt eine Zahl an, welche als Maximum für die Sortierung "Größer als", "Zwischen" und "Größer als relativer Betrag" genommen wird.<br>
-Die "Größer als"-Sortierung ist für den Aktionslog. Hierbei gibt es keinen Minimum Parameter Angabe. Der Sortierung schaut also nach allen Einträgen, welche größer als den angegebenen Betrag sind.
-Die "Zwischen"-Sortierung ist für den Aktions- und Trendlog. Hierbei gibt es einen Minimum Parameter somit sucht es nach allen Einträgen, die zwischen Min und Max liegen.
-Die "Größer als relativer Betrag" ist für den Trendlog. Der relative Betrag ist die Betragsänderung (Ohne negativ Zeichen) vom Tag selbst. Somit sucht es alle Beträge raus, welche am Tag mehr als den angegebenen Betrag sich geändert hat.
+Die **"Größer als"**-Sortierung ist für den Aktionslog. Hierbei gibt es keinen Minimum Parameter Angabe. Der Sortierung schaut also nach allen Einträgen, welche größer als den angegebenen Betrag sind.
+Die **"Zwischen"**-Sortierung ist für den Aktions- und Trendlog. Hierbei gibt es einen Minimum Parameter somit sucht es nach allen Einträgen, die zwischen Min und Max liegen.
+Die **"Größer als relativer Betrag"** ist für den Trendlog. Der relative Betrag ist die Betragsänderung (Ohne negativ Zeichen) vom Tag selbst. Somit sucht es alle Beträge raus, welche am Tag mehr als den angegebenen Betrag sich geändert hat.
 
 # Anfangsstand Parameter
 ![LS-Erststand](https://user-images.githubusercontent.com/48923414/103367298-018d9200-4ac5-11eb-8bea-26478aa1dd7c.JPG)<br>
@@ -51,10 +60,10 @@ Kann mit dem Anfangsstand Parameter zusammen genutzt werden.
 ![LS-Ausgabe](https://user-images.githubusercontent.com/48923414/103367331-15d18f00-4ac5-11eb-86bf-bcf05c12149c.JPG)<br>
 Für die Ausgabe der nun sortierten Werte, gibt es vier Möglichkeiten.<br>
 Für Aktion- und Trendlog stehen Diagramm, Grafik und der normale Log zu Verfügung.<br>
-Der normale Log gibt in Zeichen einfach alle Werte wieder.<br>
-Das Diagramm setzt alle Werte in ein Balkendiagramm ein, welches mit relativen (Prozenten) arbeitet und bis zu 10 Tage/Transaktionen anzeigt.<br>
-Die Grafikt setzt alle Wert in ein Punktdiagramm ein, welches mit absoluten Werten arbeitet und bis zu 25 Tage/Transaktionen anzeigt.<br><br>
-Das Barchart ist nur für den Aktionslog vorhanden. Es rechnet alle Transaktionen der letzten 13 Monate auf (Der aktuelle Monat sowie das letzte Jahr) und zeigt pro Monat die Einnahmen sowie die Ausgaben sowie nochmal im Gesamten.<br>
+Der **normale Log** gibt in Zeichen einfach alle Werte wieder.<br>
+Das **Diagramm** setzt alle Werte in ein Balkendiagramm ein, welches mit relativen (Prozenten) arbeitet und bis zu 10 Tage/Transaktionen anzeigt.<br>
+Die **Grafik** setzt alle Wert in ein Punktdiagramm ein, welches mit absoluten Werten arbeitet und bis zu 25 Tage/Transaktionen anzeigt.<br><br>
+Das **Barchart** ist nur für den Aktionslog vorhanden. Es rechnet alle Transaktionen der letzten 13 Monate auf (Der aktuelle Monat sowie das letzte Jahr) und zeigt pro Monat die Einnahmen sowie die Ausgaben sowie nochmal im Gesamten.<br>
 Die Prozente sind in Negativ und Positiv getrennt und haben nicht miteinander gemein. Sie zeigen nur auf, wieviel Einnahme oder Ausgaben prozentual auf das Jahr gerechnet in diesem Monat war.
 
 # Voreinstellungen
