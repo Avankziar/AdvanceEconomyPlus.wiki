@@ -1,22 +1,8 @@
-# Actionlog
+Der Aktionlog, ist jener Log, welcher bei allen Transaktionen ausgelöst wird und diese speichert.
+Dabei werden immer der Empfänger, der Sender, der Auftraggeber, der Betrag, das Datum sowie das Kommentar (falls vorhanden) gespeichert.
 
-# Trendlog
-
-# LoggerSettings
-![Das Gui ansich](https://www.spigotmc.org/attachments/loggersettings-jpg.573784/?temp_hash=e9b251080ea0b75bc116644d369c3f97)<br><br>
-
-Das Gui ist unterteilt in verschiedene Parameter.<br>
-Oben Links, Cyan-Wolleblöcke : Minimum-Parameter<br>
-Oben Rechts, Blaue-Wolleblöcke : Maximum-Parameter<br>
-Links, Redstonefackel : Auf- & Absteigend-Parameter<br>
-Rechts, Redstonefackel : Id oder Betrag.Parameter<br>
-Oben, Targetblöcke : Absender(oben links), Auftraggeber (Oben mitte), Empfänger (Oben rechts), Kommentar (2. Reihe)<br>
-Links, Violettewolleblöcke : Anfangsstand<br>
-Rechts, Magentawolleblöcke : Letzterstand<br>
-Rechts und Links, Bücher : Speicherslots für vordefinierte LoggerSettings<br>
-Birkentüre : Chatausgabe BarChart<br>
-Eichentüre : Chatausgabe Diagramm<br>
-Fichtentüre : Chatausgabe Log<br>
-Schwarzeichentüre : Chatausgabe Grafik<br><br>
-
-![Die Beschreibung von Minimum-Parameter als Beispiel](https://www.spigotmc.org/attachments/loggersettings-min-jpg.573783/?temp_hash=e9b251080ea0b75bc116644d369c3f97)<br>
+Der Empfänger ist derjenige, welcher das Geld erhält. 
+Der Sender ist derjeniger, welcher das Geld sendet. Empfänger und Sender müssen nicht unbedingt Spieler sein. Sie können ebenso die Void (Das Nichts) oder ein Bankkonto sein.
+Der Auftraggeber ist derjenige, welcher die Transaktion in Auftrag gegeben hat. Meist ist dies ein Spieler, jedoch können auch Plugins, bspw. Jobs etc., der Auftraggeber sein.
+Der Betrag ist die Menge an Geld in der Transaktion.
+Das Kommentar ist optional, kann aber für eine Beschreibung herhalten, was mit der Transaktion beabsichtigt war.
