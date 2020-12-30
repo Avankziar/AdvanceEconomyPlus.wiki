@@ -1,0 +1,1 @@
+Der Aktionlog ist jener Log, wo pro Transaktion die Beteiligten etc. gespeichert wird.
