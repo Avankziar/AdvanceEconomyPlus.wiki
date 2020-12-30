@@ -14,7 +14,7 @@ Dabei gibt es:
 * Shift + Linke oder Rechte Maustaste
 * Q
 * Strg + Q
-Dabei sind die Maustasten (meist) immer gegenseitig. Bedeutet Links und Shift + Links sind immer Gegenteilig.
+<br>Dabei sind die Maustasten (meist) immer gegenseitig. Bedeutet Links und Shift + Links sind immer Gegenteilig.
 Q (Und dabei ist die Standdartauswahl für das Droppen von Items in Minecraft gemeint) bedeutet, dass man den Parameter, auf welchen man klickt zurücksetzten will.
 Strg + Q (Standdartauswahl für das Droppen eines vollen Stacks Items in MC) bedeutet, man setzt **ALLE** Parameter auf ihren Standartwert zurück.
 
