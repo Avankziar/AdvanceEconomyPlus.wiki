@@ -61,10 +61,19 @@ Kann mit dem Anfangsstand Parameter zusammen genutzt werden.
 Für die Ausgabe der nun sortierten Werte, gibt es vier Möglichkeiten.<br>
 Für Aktion- und Trendlog stehen Diagramm, Grafik und der normale Log zu Verfügung.<br>
 Der **normale Log** gibt in Zeichen einfach alle Werte wieder.<br>
+![LS-Aktionlog](https://user-images.githubusercontent.com/48923414/103369567-c2fad600-4aca-11eb-9db6-a81f5f1d8ec4.JPG)<br>
+Oben Aktionslog, unten Trendlog<br>
+![LS-Trendlog](https://user-images.githubusercontent.com/48923414/103369605-e291fe80-4aca-11eb-9949-c8be9a44b603.JPG)
+
 Das **Diagramm** setzt alle Werte in ein Balkendiagramm ein, welches mit relativen (Prozenten) arbeitet und bis zu 10 Tage/Transaktionen anzeigt.<br>
-Die **Grafik** setzt alle Wert in ein Punktdiagramm ein, welches mit absoluten Werten arbeitet und bis zu 25 Tage/Transaktionen anzeigt.<br><br>
+![LS-Diagram](https://user-images.githubusercontent.com/48923414/103369624-ec1b6680-4aca-11eb-9227-e81ce9a4e8b4.JPG)
+
+Die **Grafik** setzt alle Wert in ein Punktdiagramm ein, welches mit absoluten Werten arbeitet und bis zu 25 Tage/Transaktionen anzeigt.<br>
+![LS-Grafic](https://user-images.githubusercontent.com/48923414/103369639-f6d5fb80-4aca-11eb-9e8d-b04aeb86f9e0.JPG)
+
 Das **Barchart** ist nur für den Aktionslog vorhanden. Es rechnet alle Transaktionen der letzten 13 Monate auf (Der aktuelle Monat sowie das letzte Jahr) und zeigt pro Monat die Einnahmen sowie die Ausgaben sowie nochmal im Gesamten.<br>
 Die Prozente sind in Negativ und Positiv getrennt und haben nicht miteinander gemein. Sie zeigen nur auf, wieviel Einnahme oder Ausgaben prozentual auf das Jahr gerechnet in diesem Monat war.
+![LS-Barchart](https://user-images.githubusercontent.com/48923414/103369659-ff2e3680-4aca-11eb-954a-40fef4761fbe.JPG)
 
 # Voreinstellungen
 ![LS-Voreinstellungen#](https://user-images.githubusercontent.com/48923414/103367341-1d913380-4ac5-11eb-84ac-5fce0c79d65d.JPG)<br>
