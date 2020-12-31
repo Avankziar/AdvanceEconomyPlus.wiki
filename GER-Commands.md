@@ -15,8 +15,7 @@ Dieser Befehl ist ein Informationsbefehl. Er gibt im Ingame-Chat alle für den S
 
 | Befehl  | Beschreibung |
 | ------------- | ------------- |
-| **/money deletelog**  | Dieser Befehl ist zum Löschen einen bestimmten ActionLoggers da. Mehr Erklärung was ein ActionLogger ist [hier](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/Logger-Action-&-Trend).
-Diese Befehl ist als Admin/Moderator Befehl gedacht, da es meistens eher sinnbefreit ist, einen ActionLogger zu löschen, außer eventuell zu Testzwecken. |
+| **/money deletelog**  | Dieser Befehl ist zum Löschen einen bestimmten ActionLoggers da. Mehr Erklärung was ein ActionLogger ist [hier](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/Logger-Action-&-Trend). Diese Befehl ist als Admin/Moderator Befehl gedacht, da es meistens eher sinnbefreit ist, einen ActionLogger zu löschen, außer eventuell zu Testzwecken. |
 | **/money player**  | Adminbefehl um alle Informationen, welche das Plugin über diesen Spieler hat, offenzulegen.  |
 | **/money recomment**  | Dieser Befehl lässt ein die Notiz/Anhang eines ActionLogger ändern. Farbcode (&2 ect.) ist nutzbar.  |
 
