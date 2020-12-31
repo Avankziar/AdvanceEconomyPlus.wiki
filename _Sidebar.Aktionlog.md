@@ -5,7 +5,8 @@
 * Econ
 * Money
 * Daueraufträge
-* Kredite<br>
+* Kredite
+
 [Permission](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Permission)<br>
 [Yamls](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Yamls)<br>
 Log-Mechanik
