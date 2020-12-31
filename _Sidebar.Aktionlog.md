@@ -3,7 +3,7 @@
 [Home](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Home)<br>
 [Befehle](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Commands)<br>
 * [Economy](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Commands#economy)
-* Money
+* [Money](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Commands#money)
 * Daueraufträge
 * Kredite
 
