@@ -2,6 +2,10 @@
 # Deutsch
 [Home](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Home)<br>
 [Befehle](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Commands)<br>
+* Econ
+* Money
+* Daueraufträge
+* Kredite
 [Permission](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Permission)<br>
 [Yamls](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Yamls)<br>
 Log-Mechanik
