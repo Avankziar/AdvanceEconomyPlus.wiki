@@ -11,13 +11,14 @@ Was nun folgt ist die "commands.yml" im Grundzustand mit den erweiterten Erklär
 # Economy
 (Die Allgemeinen Befehle)<br>
 Dieser Befehl ist ein Informationsbefehl. Er gibt im Ingame-Chat alle für den Spieler nutzbaren Befehle an, mit den Erklärungen aus der jeweiligen "Sprach"-Datei. Die Ausgabe im Chat ist anklickbar, und gibt dann in die Chat-Zeile das wieder, was in der "commands.yml" unter "Suggestion" steht.
-## deletelog
-Dieser Befehl ist zum Löschen einen bestimmten ActionLoggers da. Mehr Erklärung was ein ActionLogger ist [hier](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/Logger-Action-&-Trend).
-Diese Befehl ist als Admin/Moderator Befehl gedacht, da es meistens eher sinnbefreit ist, einen ActionLogger zu löschen, außer eventuell zu Testzwecken.
-## player
-Adminbefehl um alle Informationen, welche das Plugin über diesen Spieler hat, offenzulegen.
-## recomment
-Dieser Befehl lässt ein die Notiz/Anhang eines ActionLogger ändern. Farbcode (&2 ect.) ist nutzbar.
+
+
+| Befehl  | Beschreibung |
+| ------------- | ------------- |
+| **/money deletelog**  | Dieser Befehl ist zum Löschen einen bestimmten ActionLoggers da. Mehr Erklärung was ein ActionLogger ist [hier](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/Logger-Action-&-Trend).<br>
+Diese Befehl ist als Admin/Moderator Befehl gedacht, da es meistens eher sinnbefreit ist, einen ActionLogger zu löschen, außer eventuell zu Testzwecken.  |
+| **/money player**  | Adminbefehl um alle Informationen, welche das Plugin über diesen Spieler hat, offenzulegen.  |
+| **/money recomment**  | Dieser Befehl lässt ein die Notiz/Anhang eines ActionLogger ändern. Farbcode (&2 ect.) ist nutzbar.  |
 
 # Money
 (Alles was mit dem Spieler und seinen eigenen Geld zu tun hat)<br>
