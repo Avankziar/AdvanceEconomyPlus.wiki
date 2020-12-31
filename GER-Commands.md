@@ -15,39 +15,32 @@ Dieser Befehl ist ein Informationsbefehl. Er gibt im Ingame-Chat alle für den S
 
 | Befehl  | Beschreibung |
 | ------------- | ------------- |
-|**/money deletelog**|Dieser Befehl ist zum Löschen einen bestimmten ActionLoggers da. Mehr Erklärung was ein ActionLogger ist [hier](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/Logger-Action-&-Trend). Diese Befehl ist als Admin/Moderator Befehl gedacht, da es meistens eher sinnbefreit ist, einen ActionLogger zu löschen, außer eventuell zu Testzwecken.|
-|**/money player**| Adminbefehl um alle Informationen, welche das Plugin über diesen Spieler hat, offenzulegen.|
-|**/money recomment** | Dieser Befehl lässt ein die Notiz/Anhang eines ActionLogger ändern. Farbcode (&2 ect.) ist nutzbar.|
+|**/money deletelog <id>**|Dieser Befehl ist zum Löschen einen bestimmten ActionLoggers da. Mehr Erklärung was ein ActionLogger ist [hier](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/Logger-Action-&-Trend). Diese Befehl ist als Admin/Moderator Befehl gedacht, da es meistens eher sinnbefreit ist, einen ActionLogger zu löschen, außer eventuell zu Testzwecken.|
+|**/money player <player>**| Adminbefehl um alle Informationen, welche das Plugin über diesen Spieler hat, offenzulegen.|
+|**/money recomment <id> <message>** | Dieser Befehl lässt ein die Notiz/Anhang eines ActionLogger ändern. Farbcode (&2 ect.) ist nutzbar.|
+|||
 
 # Money
 (Alles was mit dem Spieler und seinen eigenen Geld zu tun hat)<br>
 Der Befehl zeigt das eigene Spielerkonto und wieviel sich darauf befindent.
-## freeze
-/money freeze <Spielername> | Friert das Spielerkonto ein oder gibt es frei. Kann zu Problemen führen, wenn andere Plugins mit Economy-Anbindung "unzureichend" programmiert sind.
-## give
-/money give <Spielername> <Betrag> <CustomSender> <CustomAuftraggeber> [Notiz] | Überweist den Betrag auf das Spielerkonto. CustomSender ist ein FakeSpieler, dieser kann alles mögliche sein. CustomAuftraggeber das gleiche. Notiz ünterstützt auch ColorCode (&c etc.) 
-## pay
-/money pay <Spielername> <Betrag> [Notiz] | Zahlt dem Spieler den Betrag. Notiz ünterstützt auch ColorCode (&c etc.) 
-## set
-/money set <Spielername> <Betrag> <customEmpfänger> <customAuftraggeber> [Notiz] | Setzt das Guthaben des Spielers auf den gewünschten Betrag. Siehe /money give für Custom...
-## take
-/money take <Spielername> <Betrag> <customEmpfänger> <customAuftraggeber> [Notiz] | Zieht den Betrag vom Spielerkonto ab. Siehe /money give für Custom...
-## toggle
-/money toggle &f| Schaltet Nachrichten aus und ein, die als Überweisung auf euer Spielerkonto eingehen.
-## top
-/money top [Seitenzahl] | Zeigt die Liste der bestbetuchten Spieler an.
-## ActionLog
-/money actionlog [Seitenzahl] [Spielername] | Zeigt direkt den Aktionlog bei den aktuellen Einstellungen. Dies ist ein Shortcut Befehl zu /money loggersettings
-## TrendLog
-/money trendlog [Seitenzahl] [Spielername] | Zeigt direkt den Trendlog bei den aktuellen Einstellungen. Dies ist ein Shortcut Befehl zu /money loggersettings
-## LoggerSettings
-/money loggersettings &f| Öffnet die Gui und mit angegebenen Argumenten gibt es die Daten in Form von Log, Diagram etc. aus.
-### gui
-/money loggersettings gui [Spielername] [Seitenzahl] [Methode] | Öffnet die Gui und mit angegebenen Argumenten gibt es die Daten in Form von Log, Diagram etc. aus. Dieser Befehl ist eher für Admin und intern für das Plugin selbst interessant.
-### other
-/money loggersettings other [Spielername] | Öffnet die Gui eines anderen Spielers. Funktioniert nur, wenn der Spieler aktiv ein Gui geöffnet hat.
-### text
-/money loggersettings text <Text...> | Texteditor für bestimmte Parameter der Gui. Nur benutzbar, wenn die GUI einen dazu auffordert.
+
+| Befehl  | Beschreibung |
+| ------------- | ------------- |
+|**/money freeze <Spielername>**|Friert das Spielerkonto ein oder gibt es frei. Kann zu Problemen führen, wenn andere Plugins mit Economy-Anbindung "unzureichend" programmiert sind.|
+|**/money give <Spielername> <Betrag> <CustomSender> <CustomAuftraggeber> [Notiz]**|Überweist den Betrag auf das Spielerkonto. CustomSender ist ein FakeSpieler, dieser kann alles mögliche sein. CustomAuftraggeber das gleiche. Notiz ünterstützt auch ColorCode (&c etc.)|
+|**/money pay <Spielername> <Betrag> [Notiz]**|Zahlt dem Spieler den Betrag. Notiz ünterstützt auch ColorCode (&c etc.)|
+|**money set <Spielername> <Betrag> <customEmpfänger> <customAuftraggeber> [Notiz]**|Setzt das Guthaben des Spielers auf den gewünschten Betrag. Siehe /money give für Custom...|
+|**/money take <Spielername> <Betrag> <customEmpfänger> <customAuftraggeber> [Notiz]**|Zieht den Betrag vom Spielerkonto ab. Siehe /money give für Custom...|
+|**/money toggle**|Schaltet Nachrichten aus und ein, die als Überweisung auf euer Spielerkonto eingehen.|
+|**/money top [Seitenzahl]** | Zeigt die Liste der bestbetuchten Spieler an.|
+|**/money actionlog [Seitenzahl] [Spielername]**|Zeigt direkt den Aktionlog bei den aktuellen Einstellungen. Dies ist ein Shortcut Befehl zu /money loggersettings|
+|**/money trendlog [Seitenzahl] [Spielername]**|Zeigt direkt den Trendlog bei den aktuellen Einstellungen. Dies ist ein Shortcut Befehl zu /money loggersettings|
+|**/money loggersettings**|Öffnet die Gui und mit angegebenen Argumenten gibt es die Daten in Form von Log, Diagram etc. aus.|
+|**/money loggersettings gui [Spielername] [Seitenzahl] [Methode]**|Öffnet die Gui und mit angegebenen Argumenten gibt es die Daten in Form von Log, Diagram etc. aus. Dieser Befehl ist eher für Admin und intern für das Plugin selbst interessant.|
+|**/money loggersettings other [Spielername]**|Öffnet die Gui eines anderen Spielers. Funktioniert nur, wenn der Spieler aktiv ein Gui geöffnet hat.|
+|**/money loggersettings text <Text...>**|Texteditor für bestimmte Parameter der Gui. Nur benutzbar, wenn die GUI einen dazu auffordert.|
+|****||
+
 # Daueraufträge 
 (Sich wiederholende Überweisungen mit gleichem Betrag und gleichem Empfänger) (Zurzeit nur für Spieler zu Spieler Überweisungen)
 ## Grundbefehl
