@@ -44,7 +44,7 @@ The Trendlogger also offers more. The Trendlog allows a visual view of all trend
 
 ## LoggerSettings-Gui
 Whether Action- or Trendlog, both can be set in the LoggerSettings-Gui to filter for specific settings.<br>
-Read more [here](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/Deutsch-Logger-Action-&-Trend#loggersettings)<br>
+Read more [here](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/ENG-Loggersettings)<br>
 
 ## Standing orders
 Standing orders are exactly what it sounds like. You create a standing order, set a sender by recipient, the amount, in what time frame the transfer should repeat and the start date. Once the start date is set, the standing order is saved.
