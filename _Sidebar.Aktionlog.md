@@ -1,4 +1,17 @@
 Home [ENG] [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Home)<br>
+* Features [ENG] [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Home#features)
+* Mechanic CommandTree [ENG] [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Home#mechaniken)
+* [ENG] [GER]()
+* [ENG] [GER]()
+* [ENG] [GER]()
+* [ENG] [GER]()
+* [ENG] [GER]()
+* [ENG] [GER]()
+* [ENG] [GER]()
+* [ENG] [GER]()
+* [ENG] [GER]()
+* [ENG] [GER]()
+
 Commands[ENG] [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Commands)<br>
 * Ecomony [ENG] [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Commands#economy)
 * Money [ENG] [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Commands#money)
