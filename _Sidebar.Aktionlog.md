@@ -1,15 +1,13 @@
-# English
-# Deutsch
-[Home](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Home)<br>
-[Befehle](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Commands)<br>
-* [Economy](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Commands#economy)
-* [Money](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Commands#money)
-* Daueraufträge
-* Kredite
+Home [ENG] [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Home)<br>
+Commands[ENG] [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Commands)<br>
+* Ecomony [ENG] [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Commands#economy)
+* Money [ENG] [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Commands#money)
+* StandingOrders [ENG] [GER]
+* Loans [ENG] [GER]
 
-[Permission](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Permission)<br>
-[Yamls](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Yamls)<br>
-Log-Mechanik
-* [Aktionlog](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Aktionlog)
-* [Trendlog](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Trendlog)
-* [Loggersettings](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Loggersettings)
+Permission [ENG] [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Permission)<br>
+Yamls [ENG] [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Yamls)<br>
+Log-Mechanic
+* Aktionlog [ENG] [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Aktionlog)
+* Trendlog [ENG] [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Trendlog)
+* Loggersettings [ENG] [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Loggersettings)
