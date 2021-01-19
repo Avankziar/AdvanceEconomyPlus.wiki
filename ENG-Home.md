@@ -35,7 +35,7 @@ Player accounts are the money "what the player carries on his body". The basic c
 Is planned in Built 4.
 
 ## ActionLogger
-The action logger is a transaction history. It registers all transactions. That is, if something is transferred, deducted ect. internally in the plugin, this is logged. External plugins, which are at the other end of the internal processes, must either be implemented by AEP itself or they do it themselves. For this there is an internal AEP interface, which is traded with CustomEvents. More [here](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/Deutsch-Logger-Action-&-Trend).
+The action logger is a transaction history. It registers all transactions. That is, if something is transferred, deducted ect. internally in the plugin, this is logged. External plugins, which are at the other end of the internal processes, must either be implemented by AEP itself or they do it themselves. For this there is an internal AEP interface, which is traded with CustomEvents. More [here](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/ENG-Actionlog).
 But the Actionlogger offers even more. By the so-called LoggerSettings-Gui one can scan the log quite specifically.
 
 ## TrendLogger
