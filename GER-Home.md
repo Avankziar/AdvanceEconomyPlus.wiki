@@ -16,7 +16,7 @@ AdvancedEconomyPlus, oder AEP, genannt, ist ein Economy Plugin. Es simuliert ein
 * Bankkontosystem (Build 4)
 * Vault/Tresorsystem
 
-# Grundmechaniken
+# Mechaniken
 ## CommandTree
 Der CommandTree ist dafür da, dass alle Befehle wie ein Baum, von unten nach oben sich aufspaltet. Dabei bildet der Stamm den eigentlichen Befehl, bspw. /money.<br>
 Danach folgt das erste Argument, welches weitere Argumente beinhalten kann, welche wiedermal weiter/andere Argumente beinhaltet etc. Dadurch dass genauso aufgebaut ist, nutzte ich eine Yaml-Datei, die "commands.yml", welche sämtliche Befehle, zugehörige Permissions, Ingame-Vorschläge und Erklärungen (Auf Englisch) beinhaltet.<br>
