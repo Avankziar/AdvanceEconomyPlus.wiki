@@ -21,5 +21,5 @@ Permission [ENG] [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-
 Yamls [ENG] [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Yamls)<br>
 Log-Mechanic
 * Actionlog [ENG](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/ENG-Actionlog) [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Aktionlog)
-* Trendlog [ENG] [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Trendlog)
+* Trendlog [ENG](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/ENG-Trendlog) [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Trendlog)
 * Loggersettings [ENG] [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Loggersettings)
