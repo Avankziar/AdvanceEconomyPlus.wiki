@@ -2,7 +2,7 @@ Home [ENG](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/ENG-Home) [GER](
 * Features [ENG](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/ENG-Home#features) [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Home#features)
 * Future Features [ENG](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/ENG-Home#features) [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Home#future-feature)
 * Mechanic CommandTree [ENG](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/ENG-Home#commandtree) [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Home#commandtree)
-* Mechanic YamlManager & Languages[ENG](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/ENG-Home#yamlmanager--language-support) [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Home#yamlmanager--sprachunterst%C3%BCtzung)
+* Mechanic YamlManager & Languages [ENG](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/ENG-Home#yamlmanager--language-support) [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Home#yamlmanager--sprachunterst%C3%BCtzung)
 * Mechanic Playeraccount [ENG](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/ENG-Home#player-accounts) [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Home#spielerkonten)
 * Mechanic Bankaccount [ENG](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/ENG-Home#bank-account) [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Home#bankkonto)
 * Mechanic Actionlog [ENG](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/ENG-Home#actionlogger) [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Home#actionlogger)
