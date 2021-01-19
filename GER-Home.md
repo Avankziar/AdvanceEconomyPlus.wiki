@@ -40,7 +40,7 @@ Der Actionlogger bietet aber noch mehr. Durch die sogenannten LoggerSettings-Gui
 
 ## TrendLogger
 Der pro Tag agierende Logger, ist ebenso eine Transaktionshistorie. Dieser Logger summiert alle eingerichteten Transaktionen. Abläufe gelten wie beim ActionLogger. Bedeutet, dass es entweder intern oder extern implementiert sein muss.<br>
-Der Trendlogger bietet auch noch mehr. Der Trendlog ermöglicht eine Visuelle Ansicht aller Trendverläufe, per Diagramm (Relative Zahlen) und per Grafik (absolute Zahlen).
+Der Trendlogger bietet auch noch mehr. Der Trendlog ermöglicht eine Visuelle Ansicht aller Trendverläufe, per Diagramm (Relative Zahlen) und per Grafik (absolute Zahlen). Siehe [hier](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Trendlog) für mehr.
 
 ## LoggerSettings-Gui
 Ob Action- oder Trendlog, beide kann man in der LoggerSettings-Gui so einstellen, dass es nach spezifischen Einstellungen filtert.<br>
