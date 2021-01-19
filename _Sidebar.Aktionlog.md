@@ -20,6 +20,6 @@ Commands[ENG] [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Com
 Permission [ENG] [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Permission)<br>
 Yamls [ENG] [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Yamls)<br>
 Log-Mechanic
-* Aktionlog [ENG] [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Aktionlog)
+* Actionlog [ENG](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/ENG-Actionlog) [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Aktionlog)
 * Trendlog [ENG] [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Trendlog)
 * Loggersettings [ENG] [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Loggersettings)
