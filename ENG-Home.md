@@ -40,7 +40,7 @@ But the Actionlogger offers even more. By the so-called LoggerSettings-Gui one c
 
 ## TrendLogger
 The per day acting logger, is likewise a transaction history. This logger sums up all transactions that have been set up. Processes apply as with the ActionLogger. Means that it must be implemented either internally or externally.<br>
-The Trendlogger also offers more. The Trendlog allows a visual view of all trend progressions, by chart (relative numbers) and by graph (absolute numbers).
+The Trendlogger also offers more. The Trendlog allows a visual view of all trend progressions, by chart (relative numbers) and by graph (absolute numbers). See [here](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/ENG-Trendlog) for more.
 
 ## LoggerSettings-Gui
 Whether Action- or Trendlog, both can be set in the LoggerSettings-Gui to filter for specific settings.<br>
