@@ -24,13 +24,22 @@ Mysql:
   User: admin
   Password: not_0123456789
   TableNameI: MyHomeRulesPlayerData
+# RunTaskTimer ist in Minuten, wann die Benachrichtung (Das man die Regeln akzeptieren muss) wiederholt werden soll.
 RunTaskTimer: 1
+# KickEndTimer bezieht sich in Minuten darauf, wie lange der Spieler noch Zeit hat, nach der letzten Benachrichtigung, die Regeln zu akzeptieren.
 KickEndTimer: 1
+# Wie oft die Benachrichtigung kommen soll.
 HowOftenSendMessageBeforeKick: 4
+# Der spezielle Befehl um die Regeln auch zu akzeptieren. (Dieser wird dann intern in den default Befehl umgeleitet.
 CustomCommand: /dsgvo
+# Die Boolean um einzustellen, wann und ob die Liste an Befehlen beim akzeptieren und widerrufen ausgeführt werden.
 Use:
   CommandByAccept: true
   CommandByRevoke: false
+# Die eigentlichen Befehlslisten
+# Wenn am Anfang player steht, wird das für den Spieler, aber ALS dieser Spieler ausgeführt.
+# Wenn am Anfang console steht, wird das in der Konsole ausgeführt.
+# %player% ist ein Replacer für den Spielernamen.
 CommandsBy:
   Accept:
   - player<->default test %player%
@@ -38,6 +47,7 @@ CommandsBy:
   Revoke:
   - player<->default test %player%
   - console<->default test %player%
+# Do not touchy
 Identifier:
   Click: click
   Hover: hover
