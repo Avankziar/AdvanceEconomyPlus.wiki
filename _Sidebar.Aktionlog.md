@@ -1,4 +1,4 @@
-Home [ENG](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/ENG-Home) [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Home)<br>
+Home [[ENG|ENG-Home]] [[GER|GER-Home]]<br>
 * Features [ENG](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/ENG-Home#features) [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Home#features)
 * Future Features [ENG](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/ENG-Home#features) [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Home#future-feature)
 * Mechanic CommandTree [ENG](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/ENG-Home#commandtree) [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Home#commandtree)
