@@ -1,25 +1,25 @@
 Home [[ENG|ENG-Home]] [[GER|GER-Home]]<br>
-* Features [ENG](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/ENG-Home#features) [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Home#features)
-* Future Features [ENG](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/ENG-Home#features) [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Home#future-feature)
-* Mechanic CommandTree [ENG](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/ENG-Home#commandtree) [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Home#commandtree)
-* Mechanic YamlManager & Languages [ENG](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/ENG-Home#yamlmanager--language-support) [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Home#yamlmanager--sprachunterst%C3%BCtzung)
-* Mechanic Playeraccount [ENG](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/ENG-Home#player-accounts) [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Home#spielerkonten)
-* Mechanic Bankaccount [ENG](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/ENG-Home#bank-account) [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Home#bankkonto)
-* Mechanic Actionlog [ENG](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/ENG-Home#actionlogger) [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Home#actionlogger)
-* Mechanic Trendlog [ENG](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/ENG-Home#trendlogger) [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Home#trendlogger)
-* Mechanic Loggersettings [ENG](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/ENG-Home#loggersettings-gui) [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Home#loggersettings-gui)
-* Mechanic StandingOrder [ENG](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/ENG-Home#standing-orders) [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Home#dauerauftr%C3%A4ge)
-* Mechanic Loans [ENG](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/ENG-Home#loans) [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Home#kredite)
+* Features [[ENG|ENG-Home#features]] [[GER|GER-Home#features]]
+* Future Features [[ENG|ENG-Home#features) [[GER|GER-Home#future-feature]]
+* Mechanic CommandTree [[ENG|ENG-Home#commandtree) [[GER|GER-Home#commandtree]]
+* Mechanic YamlManager & Languages [[ENG|ENG-Home#yamlmanager--language-support]] [[GER|GER-Home#yamlmanager--sprachunterst%C3%BCtzung]]
+* Economy IFH [[ENG|ENG-Home#interfacehub) [[GER|GER-Home#interfacehub]]
+* Mechanic Account [[ENG|ENG-Home#accounts) [[GER|GER-Home#accounts]]
+* Mechanic Actionlog [[ENG|ENG-Home#actionlogger) [[GER|GER-Home#actionlogger]]
+* Mechanic Trendlog [[ENG|ENG-Home#trendlogger) [[GER|GER-Home#trendlogger]]
+* Mechanic Loggersettings [[ENG|ENG-Home#loggersettings-gui) [[GER|GER-Home#loggersettings-gui]]
+* Mechanic StandingOrder [[ENG|ENG-Home#standing-orders) [[GER|GER-Home#dauerauftr%C3%A4ge]]
+* Mechanic Loans [[ENG|ENG-Home#loans) [[GER|GER-Home#kredite]]
 
-Commands[ENG] [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Commands)<br>
-* Ecomony [ENG] [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Commands#economy)
-* Money [ENG] [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Commands#money)
+Commands [ENG|ENG-Commands]] [[GER|GER-Commands]]
+* Ecomony [ENG|-Commands#economy]] [[GER|GER-Commands#economy]]
+* Money [ENG|ENG-Commands#money]] [[GER|GER-Commands#money]]
 * StandingOrders [ENG] [GER]
 * Loans [ENG] [GER]
 
-Permission [ENG] [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Permission)<br>
-Yamls [ENG] [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Yamls)<br>
+Permission [ENG] [[GER|GER-Permission]]<br>
+Yamls [ENG] [[GER|GER-Yamls]]<br>
 Log-Mechanic
-* Actionlog [ENG](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/ENG-Actionlog) [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Aktionlog)
-* Trendlog [ENG](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/ENG-Trendlog) [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Trendlog)
-* Loggersettings [ENG](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/ENG-Loggersettings) [GER](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Loggersettings)
+* Actionlog [[ENG|ENG-Actionlog]] [[GER|GER-Aktionlog]]
+* Trendlog [[ENG|ENG-Trendlog]] [[GER|GER-Trendlog]]
+* Loggersettings [[ENG|ENG-Loggersettings]] [[GER|GER-Loggersettings]]
