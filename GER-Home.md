@@ -2,7 +2,7 @@ AdvancedEconomyPlus, oder AEP, genannt, ist ein Economy Plugin. Es simuliert ein
 **Achtung! Das Plugin benötigt Mysql und das Plugin InterfaceHub! Vault wird aber weiterhin untersützt!**
 
 # Features
-* Ein einzig für AEP geschriebens neues *Vault* Plugin names InterfaceHub
+* Ein einzig für AEP, sowie andere die wollen^^, geschriebens neues *Vault* Plugin names InterfaceHub
 * Alsolute Grundbefehle, wie pay, take etc.
 * Plugin untersützt intern ChestShop, JobsReborn, Headdatabase und QuickShop(Build 3).
 * Die vielen statistischen und analytischen Chatausgaben, bspw Diagramme oder Grafiken.
