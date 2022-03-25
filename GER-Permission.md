@@ -4,6 +4,8 @@ Da die meisten Permissions Befehlsbezogen sind, werden hier nur die Bypass-Permi
 
 **Tipp: Wenn man für eine Permissionsgruppe mehrere Befehle oder Bypass-Permission nutzen will, kann man in der "commands.yml" einfach die Permissions zusammenfassen um somit im Permissionplugin nur eine Permission vergeben zu müssen.**
 
+# CountPerm
+
 # Bypass-Permission
 ## LogOther
 Lässt dich den Geldlog (ActionLogger) von einem anderen Spieler einsehen.
