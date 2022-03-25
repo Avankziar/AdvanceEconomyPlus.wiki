@@ -10,7 +10,7 @@ Was nun folgt ist die "commands.yml" im Grundzustand mit den erweiterten Erklär
 
 ***
 
-Alle Befehle werden am Ende mit einem X markiert, **WENN** die Befehle durch die Währungsdateien änderbar sind. Mehr Infos dazu [[hier|GER-Currencyfile#commands]]. Damit ist gemeint, dass aus einem **/aep actionlog** ein **/actionlog** werden kann.
+Alle Befehle werden am Ende mit einem **X** markiert, **WENN** die Befehle durch die Währungsdateien änderbar sind. Mehr Infos dazu [[hier|GER-Currencyfile#commands]]. Damit ist gemeint, dass aus einem **/aep actionlog** ein **/actionlog** werden kann.
 
 # Economy
 (Die Allgemeinen Befehle)<br>
@@ -20,9 +20,13 @@ Dieser Befehl ist ein Informationsbefehl. Er gibt im Ingame-Chat alle für den S
 |-------------|-------------|-------------|
 |/aep actionlog [Spielername] [Accountname] [Seitenzahl] [Suchkategorie]|Gibt direkt den Actionlog als Textlog aus. Optional nach Spieler, Account und Suchkategorie einstellbar|X|
 |/aep banknotification|Toggelt ob man Transaktionsbenachrichtungen für Bankkonten bekommen möchte. (Setzt das Recht dafür vorraus)|X|
-|/aep deleteallplayeraccounts &lt;player&gt;|Löscht den Spieler sowie alle Accounts die er besitzt.|||
+|/aep deleteallplayeraccounts &lt;player&gt;|Löscht den Spieler sowie alle Accounts die er besitzt.||
 |/aep deletelog &lt;id&gt;|Dieser Befehl ist zum Löschen einen bestimmten ActionLoggers da. Mehr Erklärung was ein ActionLogger ist [hier](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Aktionlog). Diese Befehl ist als Admin/Moderator Befehl gedacht, da es meistens eher sinnbefreit ist, einen ActionLogger zu löschen, außer eventuell zu Testzwecken oder wegen Regelverstöße.||
 |/aep gettotal|Zeigt für alle geladenen Währungen das gesamte Geld im System an.|X|
+|/aep loggersettings|Öffnet die Gui und mit angegebenen Argumenten gibt es die Daten in Form von Log, Diagram etc. aus.||
+|/aep loggersettings gui [Spielername] [Seitenzahl] [Methode]|Öffnet die Gui und mit angegebenen Argumenten gibt es die Daten in Form von Log, Diagram etc. aus. Dieser Befehl ist eher für Admin und intern für das Plugin selbst interessant.||
+|/aep loggersettings other [Spielername]|Öffnet die Gui eines anderen Spielers. Funktioniert nur, wenn der Spieler aktiv ein Gui geöffnet hat.||
+|/aep loggersettings text <Text...>|Texteditor für bestimmte Parameter der Gui. Nur benutzbar, wenn die GUI einen dazu auffordert.||
 |/aep player &lt;player&gt;| Adminbefehl um alle Informationen vom Spieler und seiner Konten aufzuzeigen.||
 |/aep recomment &lt;id&gt; &lt;Kategorie&gt; &lt;Notiz&gt;| Dieser Befehl lässt die Kategorie und den Notiz/Anhang eines ActionLogger ändern. Farbcode (&2 ect.) ist nutzbar.||
 |/aep toplist &lt;Währungsnamen&gt; &lt;Seitenzahl&gt;|Zeigt die Topliste dieser Währung an. Seitenzahl beginnt bei 0.|X|
@@ -30,25 +34,22 @@ Dieser Befehl ist ein Informationsbefehl. Er gibt im Ingame-Chat alle für den S
 |/aep walletnotification|Toggelt ob man Transaktionsbenachrichtungen für Brieftaschenkonten bekommen möchte. (Setzt das Recht dafür vorraus)|X|
 
 # Money
-(Alles was mit dem Spieler und seinen eigenen Geld zu tun hat)<br>
+(Alles was mit dem Spieler und seinen eigenen Geld zu tun hat, sowie die Transaktionen)<br>
+Bedenkt der **/money** Befehl ist nur für **EINE** Währung. Sollten mehrere Währungen benutzt werden müssen folgende Befehle für einen neuen Hauptbefehl hinzufügen bspw. /token oder /taler etc.
 Der Befehl zeigt das eigene Spielerkonto und wieviel sich darauf befindent.
 
-| Befehl  | Beschreibung |
-| ------------- | ------------- |
-|**/money freeze <Spielername>**|Friert das Spielerkonto ein oder gibt es frei. Kann zu Problemen führen, wenn andere Plugins mit Economy-Anbindung "unzureichend" programmiert sind.|
-|**/money give <Spielername> <Betrag> <CustomSender> <CustomAuftraggeber> [Notiz]**|Überweist den Betrag auf das Spielerkonto. CustomSender ist ein FakeSpieler, dieser kann alles mögliche sein. CustomAuftraggeber das gleiche. Notiz ünterstützt auch ColorCode (&c etc.)|
-|**/money pay <Spielername> <Betrag> [Notiz]**|Zahlt dem Spieler den Betrag. Notiz ünterstützt auch ColorCode (&c etc.)|
-|**money set <Spielername> <Betrag> <customEmpfänger> <customAuftraggeber> [Notiz]**|Setzt das Guthaben des Spielers auf den gewünschten Betrag. Siehe /money give für Custom...|
-|**/money take <Spielername> <Betrag> <customEmpfänger> <customAuftraggeber> [Notiz]**|Zieht den Betrag vom Spielerkonto ab. Siehe /money give für Custom...|
-|**/money toggle**|Schaltet Nachrichten aus und ein, die als Überweisung auf euer Spielerkonto eingehen.|
-|**/money top [Seitenzahl]** | Zeigt die Liste der bestbetuchten Spieler an.|
-|**/money actionlog [Seitenzahl] [Spielername]**|Zeigt direkt den Aktionlog bei den aktuellen Einstellungen. Dies ist ein Shortcut Befehl zu /money loggersettings|
-|**/money trendlog [Seitenzahl] [Spielername]**|Zeigt direkt den Trendlog bei den aktuellen Einstellungen. Dies ist ein Shortcut Befehl zu /money loggersettings|
-|**/money loggersettings**|Öffnet die Gui und mit angegebenen Argumenten gibt es die Daten in Form von Log, Diagram etc. aus.|
-|**/money loggersettings gui [Spielername] [Seitenzahl] [Methode]**|Öffnet die Gui und mit angegebenen Argumenten gibt es die Daten in Form von Log, Diagram etc. aus. Dieser Befehl ist eher für Admin und intern für das Plugin selbst interessant.|
-|**/money loggersettings other [Spielername]**|Öffnet die Gui eines anderen Spielers. Funktioniert nur, wenn der Spieler aktiv ein Gui geöffnet hat.|
-|**/money loggersettings text <Text...>**|Texteditor für bestimmte Parameter der Gui. Nur benutzbar, wenn die GUI einen dazu auffordert.|
-|****||
+|Befehl|Beschreibung|Änderbar|
+|-------------|-------------|Änderbar|
+|/money give <Spieler> <Accountname> <Betrag> [Kategorie] [Notiz...]|Überweist den Betrag auf den Account. Die Kategorie gibt für den späteren Actionlog als Suchkategorie ein(Am besten ohne Colorcode). Notiz ünterstützt auch ColorCode (&c etc.)|X|
+|/money giveconsole <Spieler> <Accountname> <Betrag> [Kategorie] [Notiz...]|Überweist den Betrag auf den Account. Die Kategorie gibt für den späteren Actionlog als Suchkategorie ein(Am besten ohne Colorcode). Notiz ünterstützt auch ColorCode (&c etc.)|X|
+|/money pay <Sender> <SenderAccountname> <Betrag> <Empfänger> <EmpfängerAccountname> [Kategorie] [Notiz...]|[Lange Variante] Zahlt dem Account des Spielers den Betrag. Die Kategorie gibt für den späteren Actionlog als Suchkategorie ein(Am besten ohne Colorcode). Notiz ünterstützt auch ColorCode (&c etc.)|X|
+|/money pay <SenderAccountname(Eigener)> <Betrag> <EmpfängerAccountname(Eigener)> [Kategorie] [Notiz...]|[Mittler Variante] Zahlt dem Account von einem selbst den Betrag. Die Kategorie gibt für den späteren Actionlog als Suchkategorie ein(Am besten ohne Colorcode). Notiz ünterstützt auch ColorCode (&c etc.)|X|
+|/money pay <Betrag> <Empfänger> <EmpfängerAccountname> [Kategorie] [Notiz...] |[Kurze Variante] Zahlt von dem QuickPayAccount auf dem Empfänger Account ein. Die Kategorie gibt für den späteren Actionlog als Suchkategorie ein(Am besten ohne Colorcode). Notiz ünterstützt auch ColorCode (&c etc.)|X|
+|/money paythroughgui <Empfänger> <Betrag> [Kategorie] [Notiz...]|Öffnet ein Gui, was den Senderaccount auswählt. Bei Auswahl öffnet sich zweites Gui welches den EmpfängerAccount aussuchen lässt. Danach folgt die normale Transaktion.|X|
+|money set <Spieler> <Accountname> <Betrag> [Kategorie] [Notiz...]|Setzt das Guthaben des Spielers auf den gewünschten Betrag.|X|
+|money setconsole <Spieler> <Accountname> <Betrag> [Kategorie] [Notiz...]|Setzt das Guthaben des Spielers auf den gewünschten Betrag. Nur für die Console|X|
+|/money take <Spieler> <Accountname> <Betrag> [Kategorie] [Notiz...]|Zieht den Betrag vom Spielerkonto ab.|X|
+|/money takeconsole <Spieler> <Accountname> <Betrag> [Kategorie] [Notiz...]|Zieht den Betrag vom Spielerkonto ab. Nur für Console|X|
 
 # Daueraufträge
 (Sich wiederholende Überweisungen mit gleichem Betrag und gleichem Empfänger)<br>
