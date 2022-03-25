@@ -21,7 +21,7 @@ Dieser Befehl ist ein Informationsbefehl. Er gibt im Ingame-Chat alle für den S
 |/aep actionlog [Spielername] [Accountname] [Seitenzahl] [Suchkategorie]|Gibt direkt den Actionlog als Textlog aus. Optional nach Spieler, Account und Suchkategorie einstellbar|X|
 |/aep banknotification|Toggelt ob man Transaktionsbenachrichtungen für Bankkonten bekommen möchte. (Setzt das Recht dafür vorraus)|X|
 |/aep deleteallplayeraccounts &lt;player&gt;|Löscht den Spieler sowie alle Accounts die er besitzt.|||
-|/aep deletelog &lt;id&gt;|Dieser Befehl ist zum Löschen einen bestimmten ActionLoggers da. Mehr Erklärung was ein ActionLogger ist [[hier|GER-Aktionlog]]. Diese Befehl ist als Admin/Moderator Befehl gedacht, da es meistens eher sinnbefreit ist, einen ActionLogger zu löschen, außer eventuell zu Testzwecken oder wegen Regelverstöße.||
+|/aep deletelog &lt;id&gt;|Dieser Befehl ist zum Löschen einen bestimmten ActionLoggers da. Mehr Erklärung was ein ActionLogger ist [hier](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Aktionlog). Diese Befehl ist als Admin/Moderator Befehl gedacht, da es meistens eher sinnbefreit ist, einen ActionLogger zu löschen, außer eventuell zu Testzwecken oder wegen Regelverstöße.||
 |/aep gettotal|Zeigt für alle geladenen Währungen das gesamte Geld im System an.|X|
 |/aep player &lt;player&gt;| Adminbefehl um alle Informationen vom Spieler und seiner Konten aufzuzeigen.||
 |/aep recomment &lt;id&gt; &lt;Kategorie&gt; &lt;Notiz&gt;| Dieser Befehl lässt die Kategorie und den Notiz/Anhang eines ActionLogger ändern. Farbcode (&2 ect.) ist nutzbar.||
