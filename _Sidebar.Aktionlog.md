@@ -12,7 +12,7 @@ Home [[ENG|ENG-Home]] [[GER|GER-Home]]<br>
 * Mechanic Loans [[ENG|ENG-Home#loans) [[GER|GER-Home#kredite]]
 
 Commands [ENG|ENG-Commands]] [[GER|GER-Commands]]
-* Ecomony [ENG|-Commands#economy]] [[GER|GER-Commands#economy]]
+* Ecomony [ENG|ENG-Commands#economy]] [[GER|GER-Commands#economy]]
 * Money [ENG|ENG-Commands#money]] [[GER|GER-Commands#money]]
 * StandingOrders [ENG] [GER]
 * Loans [ENG] [GER]
