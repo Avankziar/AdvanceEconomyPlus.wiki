@@ -39,7 +39,7 @@ Bedenkt der **/money** Befehl ist nur für **EINE** Währung. Sollten mehrere W�
 Der Befehl zeigt das eigene Spielerkonto und wieviel sich darauf befindent.
 
 |Befehl|Beschreibung|Änderbar|
-|-------------|-------------|Änderbar|
+|-------------|-------------|-------------|
 |/money give <Spieler> <Accountname> <Betrag> [Kategorie] [Notiz...]|Überweist den Betrag auf den Account. Die Kategorie gibt für den späteren Actionlog als Suchkategorie ein(Am besten ohne Colorcode). Notiz ünterstützt auch ColorCode (&c etc.)|X|
 |/money giveconsole <Spieler> <Accountname> <Betrag> [Kategorie] [Notiz...]|Überweist den Betrag auf den Account. Die Kategorie gibt für den späteren Actionlog als Suchkategorie ein(Am besten ohne Colorcode). Notiz ünterstützt auch ColorCode (&c etc.)|X|
 |/money pay <Sender> <SenderAccountname> <Betrag> <Empfänger> <EmpfängerAccountname> [Kategorie] [Notiz...]|[Lange Variante] Zahlt dem Account des Spielers den Betrag. Die Kategorie gibt für den späteren Actionlog als Suchkategorie ein(Am besten ohne Colorcode). Notiz ünterstützt auch ColorCode (&c etc.)|X|
