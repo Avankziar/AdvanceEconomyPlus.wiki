@@ -33,6 +33,12 @@ Dieser Befehl ist ein Informationsbefehl. Er gibt im Ingame-Chat alle für den S
 |/aep trendlog [Spielername] [Accountname] [Seitenzahl]|Gibt direkt den Trendlog als Textlog aus. Optional nach Spieler und Account einstellbar|X|
 |/aep walletnotification|Toggelt ob man Transaktionsbenachrichtungen für Brieftaschenkonten bekommen möchte. (Setzt das Recht dafür vorraus)|X|
 
+# Account
+Hier folgen alle Befehle um Eigenschaften oder Rechte für Accounts zu verändern. Bedenke, dass einige Eigenschaften von Accounts nicht veränderbar sind, wie bspw. die Währung.
+|Befehl|Beschreibung|Änderbar|
+|-------------|-------------|-------------|
+|/aep account |||
+
 # Money
 (Alles was mit dem Spieler und seinen eigenen Geld zu tun hat, sowie die Transaktionen)<br>
 Bedenkt der **/money** Befehl ist nur für **EINE** Währung. Sollten mehrere Währungen benutzt werden müssen folgende Befehle für einen neuen Hauptbefehl hinzufügen bspw. /token oder /taler etc.
@@ -40,16 +46,16 @@ Der Befehl zeigt das eigene Spielerkonto und wieviel sich darauf befindent.
 
 |Befehl|Beschreibung|Änderbar|
 |-------------|-------------|-------------|
-|/money give <Spieler> <Accountname> <Betrag> [Kategorie] [Notiz...]|Überweist den Betrag auf den Account. Die Kategorie gibt für den späteren Actionlog als Suchkategorie ein(Am besten ohne Colorcode). Notiz ünterstützt auch ColorCode (&c etc.)|X|
-|/money giveconsole <Spieler> <Accountname> <Betrag> [Kategorie] [Notiz...]|Überweist den Betrag auf den Account. Die Kategorie gibt für den späteren Actionlog als Suchkategorie ein(Am besten ohne Colorcode). Notiz ünterstützt auch ColorCode (&c etc.)|X|
-|/money pay <Sender> <SenderAccountname> <Betrag> <Empfänger> <EmpfängerAccountname> [Kategorie] [Notiz...]|[Lange Variante] Zahlt dem Account des Spielers den Betrag. Die Kategorie gibt für den späteren Actionlog als Suchkategorie ein(Am besten ohne Colorcode). Notiz ünterstützt auch ColorCode (&c etc.)|X|
-|/money pay <SenderAccountname(Eigener)> <Betrag> <EmpfängerAccountname(Eigener)> [Kategorie] [Notiz...]|[Mittler Variante] Zahlt dem Account von einem selbst den Betrag. Die Kategorie gibt für den späteren Actionlog als Suchkategorie ein(Am besten ohne Colorcode). Notiz ünterstützt auch ColorCode (&c etc.)|X|
-|/money pay <Betrag> <Empfänger> <EmpfängerAccountname> [Kategorie] [Notiz...] |[Kurze Variante] Zahlt von dem QuickPayAccount auf dem Empfänger Account ein. Die Kategorie gibt für den späteren Actionlog als Suchkategorie ein(Am besten ohne Colorcode). Notiz ünterstützt auch ColorCode (&c etc.)|X|
-|/money paythroughgui <Empfänger> <Betrag> [Kategorie] [Notiz...]|Öffnet ein Gui, was den Senderaccount auswählt. Bei Auswahl öffnet sich zweites Gui welches den EmpfängerAccount aussuchen lässt. Danach folgt die normale Transaktion.|X|
-|money set <Spieler> <Accountname> <Betrag> [Kategorie] [Notiz...]|Setzt das Guthaben des Spielers auf den gewünschten Betrag.|X|
-|money setconsole <Spieler> <Accountname> <Betrag> [Kategorie] [Notiz...]|Setzt das Guthaben des Spielers auf den gewünschten Betrag. Nur für die Console|X|
-|/money take <Spieler> <Accountname> <Betrag> [Kategorie] [Notiz...]|Zieht den Betrag vom Spielerkonto ab.|X|
-|/money takeconsole <Spieler> <Accountname> <Betrag> [Kategorie] [Notiz...]|Zieht den Betrag vom Spielerkonto ab. Nur für Console|X|
+|/money give &lt;Spieler&gt; &lt;Accountname&gt; &lt;Betrag&gt; [Kategorie] [Notiz...]|Überweist den Betrag auf den Account. Die Kategorie gibt für den späteren Actionlog als Suchkategorie ein(Am besten ohne Colorcode). Notiz ünterstützt auch ColorCode (&c etc.)|X|
+|/money giveconsole &lt;Spieler&gt; &lt;Accountname&gt; &lt;Betrag&gt; [Kategorie] [Notiz...]|Überweist den Betrag auf den Account. Die Kategorie gibt für den späteren Actionlog als Suchkategorie ein(Am besten ohne Colorcode). Notiz ünterstützt auch ColorCode (&c etc.)|X|
+|/money pay &lt;Sender&gt; &lt;SenderAccountname&gt; &lt;Betrag&gt; &lt;Empfänger&gt; &lt;EmpfängerAccountname&gt; [Kategorie] [Notiz...]|[Lange Variante] Zahlt dem Account des Spielers den Betrag. Die Kategorie gibt für den späteren Actionlog als Suchkategorie ein(Am besten ohne Colorcode). Notiz ünterstützt auch ColorCode (&c etc.)|X|
+|/money pay &lt;SenderAccountname(Eigener)&gt; &lt;Betrag&gt; &lt;EmpfängerAccountname(Eigener)&gt; [Kategorie] [Notiz...]|[Mittler Variante] Zahlt dem Account von einem selbst den Betrag. Die Kategorie gibt für den späteren Actionlog als Suchkategorie ein(Am besten ohne Colorcode). Notiz ünterstützt auch ColorCode (&c etc.)|X|
+|/money pay &lt;Betrag&gt; &lt;Empfänger&gt; &lt;EmpfängerAccountname&gt; [Kategorie] [Notiz...] |[Kurze Variante] Zahlt von dem QuickPayAccount auf dem Empfänger Account ein. Die Kategorie gibt für den späteren Actionlog als Suchkategorie ein(Am besten ohne Colorcode). Notiz ünterstützt auch ColorCode (&c etc.)|X|
+|/money paythroughgui &lt;Empfänger&gt; &lt;Betrag&gt; [Kategorie] [Notiz...]|Öffnet ein Gui, was den Senderaccount auswählt. Bei Auswahl öffnet sich zweites Gui welches den EmpfängerAccount aussuchen lässt. Danach folgt die normale Transaktion.|X|
+|money set &lt;Spieler&gt; &lt;Accountname&gt; &lt;Betrag&gt; [Kategorie] [Notiz...]|Setzt das Guthaben des Spielers auf den gewünschten Betrag.|X|
+|money setconsole &lt;Spieler&gt; &lt;Accountname&gt; &lt;Betrag&gt; [Kategorie] [Notiz...]|Setzt das Guthaben des Spielers auf den gewünschten Betrag. Nur für die Console|X|
+|/money take &lt;Spieler&gt; &lt;Accountname&gt; &lt;Betrag&gt; [Kategorie] [Notiz...]|Zieht den Betrag vom Spielerkonto ab.|X|
+|/money takeconsole &lt;Spieler&gt; &lt;Accountname&gt; &lt;Betrag&gt; [Kategorie] [Notiz...]|Zieht den Betrag vom Spielerkonto ab. Nur für Console|X|
 
 # Daueraufträge
 (Sich wiederholende Überweisungen mit gleichem Betrag und gleichem Empfänger)<br>
