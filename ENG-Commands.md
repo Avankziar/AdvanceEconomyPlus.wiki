@@ -33,7 +33,7 @@ This command is an information command. In the in-game chat, he gives all the co
 |/aep trendlog [player name] [account name] [page number]|Outputs the trend log directly as a text log. Optionally adjustable by player and account|X|
 |/aep walletnotification|Toggles whether to receive transaction notifications for wallet accounts. (Requires permission to do so)|X|
 
-# accounts
+# Accounts
 All commands to change properties or rights for accounts follow here. Note that some account properties cannot be changed, such as the currency.
 |Command|Description|Changeable|
 |-------------|-------------|-------------|
@@ -47,7 +47,7 @@ All commands to change properties or rights for accounts follow here. Note that 
 |/aep account setowner <playername> <accountname> <new owner>|Sets a new owner. Must have a bypass perm or have the appropriate account permission.||
 |/aep account setquickpay <account name>|Sets the specified account as Quickpay. See /aep pay for the short version.||
 
-#Money
+# Money
 (Everything related to the player and his own money, as well as the transactions)<br>
 Remember the **/money** command is for **ONE** currency only. If several currencies are used, the following commands must be added for a new main command, e.g. /token or /taler etc.
 The command shows your player account and how much is on it.
@@ -66,7 +66,7 @@ The command shows your player account and how much is on it.
 |/money take &lt;player&gt; &lt;Account Name&gt; &lt;amount&gt; [Category] [Note...]|Deducts the amount from the player's account.|X|
 |/money takeconsole &lt;player&gt; &lt;Account Name&gt; &lt;amount&gt; [Category] [Note...]|Deducts the amount from the player's account. Only for Console|X|
 
-# Standing orders
+# Standingorder
 (Repeating transfers with same amount and same recipient)<br>
 (Currently only for player to player transfers)
 |Command|Description|Changeable|
