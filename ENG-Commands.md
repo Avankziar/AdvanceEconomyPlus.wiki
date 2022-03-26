@@ -3,7 +3,7 @@ To talk about commands, you first have to know that this plugin uses a so-called
 This is followed by the first argument, which can contain further arguments, which again contain further/other arguments, etc.
 Because it is structured the same way, I used a yaml file, the "commands.yml", which contains all commands, associated permissions, in-game suggestions and explanations (in English). <br>**All variables are fully editable!** <br>Meaning in plain language, you can rename the commands, permissions etc. all to change them to your liking.
 
-Since the new currency system allows changing the commands from `SINGLE` and `NESTED`, aka `/pay` or `/money pay`, it is important for multiple currencies to take this into account. More information [[here|GER-Currencyfile#commands]].
+Since the new currency system allows changing the commands from `SINGLE` and `NESTED`, aka `/pay` or `/money pay`, it is important for multiple currencies to take this into account. More information [[here|ENG-Currencyfile#commands]].
 
 What now follows is the "commands.yml" in its basic state with the extended explanations.
 
@@ -21,7 +21,7 @@ This command is an information command. In the in-game chat, he gives all the co
 |/aep actionlog [player name] [account name] [page number] [search category]|Outputs the action log directly as a text log. Optionally adjustable by player, account and search category|X|
 |/aep banknotification|Toggles whether to receive transaction notifications for bank accounts. (Requires permission to do so)|X|
 |/aep deleteallplayeraccounts &lt;player&gt;|Deletes the player and all accounts he owns.||
-|/aep deletelog &lt;id&gt;|This command is for deleting a specific ActionLogger. More explanation of what an ActionLogger is [here](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Aktionlog). This command is intended as an admin/moderator command, as most of the time it makes little sense to delete an ActionLogger, except possibly for testing purposes or because of rule violations.||
+|/aep deletelog &lt;id&gt;|This command is for deleting a specific ActionLogger. More explanation of what an ActionLogger is [here](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/ENG-Aktionlog). This command is intended as an admin/moderator command, as most of the time it makes little sense to delete an ActionLogger, except possibly for testing purposes or because of rule violations.||
 |/aep gettotal|Shows the total money in the system for all loaded currencies.|X|
 |/aep loggersettings|Opens the gui and with specified arguments it outputs the data in the form of a log, diagram etc.||
 |/aep loggersettings gui [player name] [page number] [method]|Opens the gui and with specified arguments it outputs the data in the form of log, diagram etc. This command is more interesting for admin and internally for the plugin itself.||
