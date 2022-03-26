@@ -1,15 +1,15 @@
 # Plugin
 ```
-Stand 30.12.2020
+Stand 26.03.2022
 main: main.java.me.avankziar.aep.spigot.AdvancedEconomyPlus
 name: AdvancedEconomyPlus
-version: 3
+version: 4
 load: STARTUP
-api-version: 1.16
+api-version: 1.18
 description: a Economy-Plugin
 author: Avankziar
-depend: [Vault]
-softdepend: [ChestShop,Jobs,HeadDatabase,QuickShop]
+depend: [InterfaceHub]
+softdepend: [Vault,ChestShop,Jobs,HeadDatabase,QuickShop]
 website: https://www.spigotmc.org/resources/advanced-economy-plus.79828/
 ```
 
@@ -17,11 +17,9 @@ website: https://www.spigotmc.org/resources/advanced-economy-plus.79828/
 ```
 name: AdvancedEconomyPlus
 main: main.java.me.avankziar.aep.bungee.AdvancedEconomyPlus
-version: 3
+version: 4
 author: Avankziar
 ```
-
-# Config
 
 # Sprachen
 Die Sprachdateien werde ich im Wiki nicht erklären, da es eigentlich da nix zu erklären gibt.<br>
