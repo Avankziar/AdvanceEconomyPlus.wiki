@@ -13,9 +13,10 @@ Home [[ENG|ENG-Home]] [[GER|GER-Home]]<br>
 
 Commands [[ENG|ENG-Commands]] [[GER|GER-Commands]]
 * Ecomony [[ENG|ENG-Commands#economy]] [[GER|GER-Commands#economy]]
+* Account [ENG] [[GER|GER-Commands#account]]
 * Money [[ENG|ENG-Commands#money]] [[GER|GER-Commands#money]]
-* StandingOrders [ENG] [GER]
-* Loans [ENG] [GER]
+* StandingOrders [ENG] [[GER|GER-Commands#daueraufträge]]
+* Loans [ENG] [[GER|GER-Commands#kredite]]
 
 Permission [ENG] [[GER|GER-Permission]]<br>
 Yamls [ENG] [[GER|GER-Yamls]]<br>
