@@ -33,7 +33,7 @@ This command is an information command. In the in-game chat, he gives all the co
 |/aep trendlog [player name] [account name] [page number]|Outputs the trend log directly as a text log. Optionally adjustable by player and account|X|
 |/aep walletnotification|Toggles whether to receive transaction notifications for wallet accounts. (Requires permission to do so)|X|
 
-# Accounts
+# Account
 All commands to change properties or rights for accounts follow here. Note that some account properties cannot be changed, such as the currency.
 |Command|Description|Changeable|
 |-------------|-------------|-------------|
