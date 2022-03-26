@@ -102,5 +102,5 @@ Der Befehl zeigt das eigene Spielerkonto und wieviel sich darauf befindent.
 |/loan reject|Lehnt einen Kreditvorschlag ab.||
 |/loan repay &lt;id&gt; &lt;Betrag&gt;|Zahlt einen Betrag vom Kredit ab.||
 |/loan send &lt;Spielername&gt;|Sendet einen Kreditvorschlag einem Spieler.||
-|/loan time &lt;startdatum~dd.MM.yyyy-HH:mm&gt; &lt;enddatum~dd.MM.yyyy-HH:mm&gt; &lt;ratenzyklus~dd-HH:mm&gt;|Setzt die Zeiten für den Kreditvorschlag.||
+|/loan time &lt;startdatum dd.MM.yyyy-HH:mm&gt; &lt;enddatum dd.MM.yyyy-HH:mm&gt; &lt;ratenzyklus dd-HH:mm&gt;|Setzt die Zeiten für den Kreditvorschlag.||
 |/loan transfer &lt;id&gt; &lt;Spielername&gt;|Überträgt den Eigentümerstatus und Rückzahlrecht an den Spieler.||
