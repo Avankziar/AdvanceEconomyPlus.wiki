@@ -73,15 +73,15 @@ Der Befehl zeigt das eigene Spielerkonto und wieviel sich darauf befindent.
 |-------------|-------------|-------------|
 |/standingorder|Zeigt die eigenen Daueraufträge an||
 |/standingorder [Seitenzahl] [Spielername]|Zeigt die eigenen Daueraufträge an oder die des angegebenen Spielers.||
-|/standingorder amount <Betrag> [ID]|Setzt den Betrag für ein noch wartenden Dauerauftrag. Optional für einen schon existierenden Dauerauftrag.||
+|/standingorder amount &lt;Betrag&gt; [ID]|Setzt den Betrag für ein noch wartenden Dauerauftrag. Optional für einen schon existierenden Dauerauftrag.||
 |/standingorder cancel|Bricht den noch wartenden Dauerauftrag ab.||
-|/standingorder create <name> <SenderAccountID> <EmpfängerAccountID>|Erstellt einen wartenden Dauerauftrag. Durch weitere Einstellung wird dieser finalisiert.||
-|/standingorder delete <id>|Löscht den schon existierenden Dauerauftrag.||
+|/standingorder create &lt;Dauerauftragname&gt; &lt;SenderAccountID&gt; &lt;EmpfängerAccountID&gt;|Erstellt einen wartenden Dauerauftrag. Durch weitere Einstellung wird dieser finalisiert.||
+|/standingorder delete &lt;id&gt;|Löscht den schon existierenden Dauerauftrag.||
 |/standingorder info [id]|Zeigt alle Info zu einem Dauerauftrag an. Bei keiner Angabe, zeigt es den noch wartenden Dauerauftrag.||
 |/standingorder list [Seitenzahl]|Listet alle Daueraufträge von allen Spielern auf.||
-|/standingorder pause <id>|Pausiert den Dauerauftrag. Falls er vorher abgebrochen wurde, setzte er den Status zurück.||
-|/standingorder repeatingtime <dd-HH:mm Wert>|Setzt eine Wiederholungsvariable, welche im dd-HH:mm Format geschrieben werden muss.||
-|/standingorder starttime <dd.MM.yyyy-HH:mm Wert>|Setzt das Startdatum. Es müssen vorher alle anderen Eigenschaften gesetzt sein, denn dieser Befehl startet auch gleichzeitig den Dauerauftrag!||
+|/standingorder pause &lt;id&gt;|Pausiert den Dauerauftrag. Falls er vorher abgebrochen wurde, setzte er den Status zurück.||
+|/standingorder repeatingtime &lt;dd-HH:mm Wert&gt;|Setzt eine Wiederholungsvariable, welche im dd-HH:mm Format geschrieben werden muss.||
+|/standingorder starttime &lt;dd.MM.yyyy-HH:mm Wert&gt;|Setzt das Startdatum. Es müssen vorher alle anderen Eigenschaften gesetzt sein, denn dieser Befehl startet auch gleichzeitig den Dauerauftrag!||
 
 # Kredite 
 (Leihen von Geld von einem Spieler zum Anderen)
@@ -90,17 +90,17 @@ Der Befehl zeigt das eigene Spielerkonto und wieviel sich darauf befindent.
 |-------------|-------------|-------------|
 |/loan [Seitenzahl] [Spielername]|Zeigt die eigenen Kredite an. Optional mit additionale Permission auch die Kredite anderer.||
 |/loan accept [bestätigen]|Akzeptiert den Kreditvorschlag. Der vermerkte Leihbetrag wird sofort danach überwiesen.||
-|/loan amount <gesamtbetrag> <ratenbetrag> <zinzen in %>|Setzt für den Gesamtbetrag, Ratenbetrag und die Zinsen für einen Kredit, welcher sich noch in Bearbeitung befindet.||
+|/loan amount &lt;Gesamtbetrag&gt; &lt;Ratenbetrag&gt; &lt;Zinzen in %&gt;|Setzt für den Gesamtbetrag, Ratenbetrag und die Zinsen für einen Kredit, welcher sich noch in Bearbeitung befindet.||
 |/loan cancel|Bricht die Krediterstellung ab.||
-|/loan create <Name> <SenderAccountID> <EmpfängerAccountID> <Schuldnername>|Erstellt einen Kreditvorschlag.||
-|/loan forgive <id>|Der Restbetrag des Kredits wird erlassen.||
+|/loan create &lt;Kreditname&gt; &lt;SenderAccountID&gt; &lt;EmpfängerAccountID&gt; &lt;Schuldnername&gt;|Erstellt einen Kreditvorschlag.||
+|/loan forgive &lt;id&gt;|Der Restbetrag des Kredits wird erlassen.||
 |/loan info [id]|Zeigt alle Infos zu allen Krediten an. Ohne Id, wird der Kreditvorschlag angezeigt.||
-|/loan inherit <id> <Spielername> <AccountID>|Lässt den Spieler den Kredit erben. Somit muss er nun zahlen. Adminbefehl um bei Betrugsfall mit einem 2. Account, diesen dann zu belasten.||
+|/loan inherit &lt;id&gt; &lt;Spielername&gt; &lt;AccountID&gt;|Lässt den Spieler den Kredit erben. Somit muss er nun zahlen. Adminbefehl um bei Betrugsfall mit einem 2. Account, diesen dann zu belasten oder sonstiges.||
 |/loan list [Seitenzahl]|Zeigt seitenbasiert alle Kredite als Liste.||
-|/loan pause <id>|Pausiert oder nimmt die Zahlungen des Kredits wieder auf. Nur für den Krediteigentümer möglich!||
-|/loan payback <id>|Zahlt dem Spieler den Rest des Kredites zurück als Admin.||
+|/loan pause &lt;id&gt;|Pausiert oder nimmt die Zahlungen des Kredits wieder auf. Nur für den Krediteigentümer möglich!||
+|/loan payback &lt;id&gt;|Zahlt dem Spieler den Rest des Kredites zurück als Admin.||
 |/loan reject|Lehnt einen Kreditvorschlag ab.||
-|/loan repay <id> <Betrag>|Zahlt einen Betrag vom Kredit ab.||
-|/loan send <Spielername>|Sendet einen Kreditvorschlag einem Spieler.||
-|/loan time <startdatum|dd.MM.yyyy-HH:mm> <enddatum|dd.MM.yyyy-HH:mm> <ratenzyklus|dd-HH:mm>|Setzt die Zeiten für den Kreditvorschlag.||
-|/loan transfer <id> <Spielername>|Überträgt den Eigentümerstatus und Rückzahlrecht an den Spieler.||
+|/loan repay &lt;id&gt; &lt;Betrag&gt;|Zahlt einen Betrag vom Kredit ab.||
+|/loan send &lt;Spielername&gt;|Sendet einen Kreditvorschlag einem Spieler.||
+|/loan time &lt;startdatum~dd.MM.yyyy-HH:mm&gt; &lt;enddatum~dd.MM.yyyy-HH:mm&gt; &lt;ratenzyklus~dd-HH:mm&gt;|Setzt die Zeiten für den Kreditvorschlag.||
+|/loan transfer &lt;id&gt; &lt;Spielername&gt;|Überträgt den Eigentümerstatus und Rückzahlrecht an den Spieler.||
