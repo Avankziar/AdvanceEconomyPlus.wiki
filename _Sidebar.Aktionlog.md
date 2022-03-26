@@ -19,8 +19,10 @@ Commands [[ENG|ENG-Commands]] [[GER|GER-Commands]]
 * Loans [[ENG|ENG-Commands#loans]] [[GER|GER-Commands#kredite]]
 
 Permission [ENG] [[GER|GER-Permission]]<br>
-Yamls [ENG] [[GER|GER-Yamls]]<br>
-Log-Mechanic
+Yamls (plugin.yml etc.) [[ENG|ENG-Yamls]] [[GER|GER-Yamls]]<br>
+* Config.yml [[ENG|ENG-Configfile]] [[GER|GER-Configfile]]
+* Currency.yml [[ENG|ENG-Currencyfile]] [[GER|GER-Currencyfile]]
+<br>Log-Mechanic
 * Actionlog [[ENG|ENG-Actionlog]] [[GER|GER-Aktionlog]]
 * Trendlog [[ENG|ENG-Trendlog]] [[GER|GER-Trendlog]]
 * Loggersettings [[ENG|ENG-Loggersettings]] [[GER|GER-Loggersettings]]
