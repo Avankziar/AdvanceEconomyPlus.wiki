@@ -13,7 +13,7 @@ softdepend: [Vault,ChestShop,Jobs,HeadDatabase,QuickShop]
 website: https://www.spigotmc.org/resources/advanced-economy-plus.79828/
 ```
 
-#Bungee
+# Bungee
 ```
 name: AdvancedEconomyPlus
 main: main.java.me.avankziar.aep.bungee.AdvancedEconomyPlus
