@@ -21,7 +21,8 @@ Commands [[ENG|ENG-Commands]] [[GER|GER-Commands]]
 Permission [ENG] [[GER|GER-Permission]]<br>
 Yamls (plugin.yml etc.) [[ENG|ENG-Yamls]] [[GER|GER-Yamls]]<br>
 * Config.yml [[ENG|ENG-Configfile]] [[GER|GER-Configfile]]
-* Currency.yml [[ENG|ENG-Currencyfile]] [[GER|GER-Currencyfile]]<br>
+* Currency.yml [[ENG|ENG-Currencyfile]] [[GER|GER-Currencyfile]]
+
 Log-Mechanic
 * Actionlog [[ENG|ENG-Actionlog]] [[GER|GER-Aktionlog]]
 * Trendlog [[ENG|ENG-Trendlog]] [[GER|GER-Trendlog]]
