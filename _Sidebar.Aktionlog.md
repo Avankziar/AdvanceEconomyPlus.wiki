@@ -9,7 +9,7 @@ Home [[ENG|ENG-Home]] [[GER|GER-Home]]<br>
 * Mechanic Trendlog [[ENG|ENG-Home#trendlogger]] [[GER|GER-Home#trendlogger]]
 * Mechanic Loggersettings [[ENG|ENG-Home#loggersettings-gui]] [[GER|GER-Home#loggersettings-gui]]
 * Mechanic StandingOrder [[ENG|ENG-Home#standing-orders]] [[GER|GER-Home#dauerauftr%C3%A4ge]]
-* Mechanic Loans [[ENG|ENG-Home#loans) [[GER|GER-Home#kredit]]
+* Mechanic Loans [[ENG|ENG-Home#loans]] [[GER|GER-Home#kredite]]
 
 Commands [[ENG|ENG-Commands]] [[GER|GER-Commands]]
 * Ecomony [[ENG|ENG-Commands#economy]] [[GER|GER-Commands#economy]]
