@@ -3,14 +3,14 @@
 Language: GER
 Mysql:
   Status: true
-  Host: 116.202.51.56
+  Host: 
   Port: 3306
   DatabaseName: mcp201
   SSLEnabled: false
   AutoReconnect: true
   VerifyServerCertificate: false
-  User: mcp201
-  Password: baJBcPhXXSu6OUpimEDi
+  User: 
+  Password: 
 Identifier:
   Click: click
   Hover: hover
