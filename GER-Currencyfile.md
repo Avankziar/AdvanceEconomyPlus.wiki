@@ -58,6 +58,25 @@ Gradation:
 Der Rest wie Plural, Singular und Symbol sind selbsterklärend. Man kann diese auch mit ColorCodes (&c oder &#FF0000 für Hellrot) ausstatten.
 Programmiertechnisch sind bis zu 50 Abstufungen möglich, weiter als 50 zählt AEP nicht weiter^^.
 
+# Accounterstellung beim Spielerjoin
+Da am Anfang alle Accounts vordefiniert sind, wird das in diesem Part definiert. <br>
+[AccountCategory](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/general/economy/account/AccountCategory.java) [AccountManagementType](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/general/economy/account/AccountManagementType.java)
+```
+WhenPlayerFirstJoin:
+  # Definiert ob Brieftaschenähnliche Accounts erstellt werden sollen, welche darunter definiert werden.
+  CreateWallets: true
+  # Folgende Terms werden wie folge definiert:
+  # AccountCategory, Startgeld, Nachfolgend werden ALLE AccountManagementTypen aufgeschrieben, welche der Eigentümer(Spieler) haben soll.
+  WalletsToCreate:
+  - MAIN;true;1000;CAN_ADMINISTRATE_ACCOUNT;CAN_RECEIVES_NOTIFICATIONS;CAN_SEE_BALANCE;CAN_SEE_LOG;CAN_SET_AS_DEFAULT_ACCOUNT;CAN_WITHDRAW
+  - SAVING;true;1000;CAN_ADMINISTRATE_ACCOUNT;CAN_SEE_BALANCE;CAN_RECEIVES_NOTIFICATIONS;CAN_SEE_LOG;CAN_SET_AS_DEFAULT_ACCOUNT;CAN_WITHDRAW
+  # Definiert ob Bankähnliche Accounts erstellt werden sollen, welche darunter definiert werden.
+  CreateBanks: true
+  BanksToCreate:
+  - TAX;true;0;CAN_SEE_BALANCE;CAN_SEE_LOG
+  - VOID;true;0;CAN_SEE_BALANCE;CAN_SEE_LOG
+```
+
 # Commands
 Der Abschnitt der Commands ist ein Teil der definierbaren Befehlsstruktur. Der Andere Teil ist in der `commands.yml` enthalten, aber mit der gleichen Logik aufgebaut.
 ```
@@ -115,10 +134,13 @@ Commands:
 ```
 
 # Steuern
-
+AEP erlaubt bei seinen interen Abläufen Steuerabgaben einzubauen. Momentan sind 5 Steuer vorhanden. Bedenkt, externe Plugins, können auf deren interne Abläufe eigene Steuern einbauen, die jedoch hier nicht zu finden sind.<br>
+Die vorhandenen Steuer sind: Transaktion zwischen Spieler (/pay etc.), Währungsumtausch, Kreditleihen, Kreditrückzahlung, Dauerauftrag.<br>
+Der Boolean hinter dem Namen, definiert, ob die Steuer exklusiv(true) oder inklusiv(false) ist. Heißt bei exklusiv, wäre bei einen /pay xy 500 der Abzuhebende Betrag die 500 + 500*Steuer in Prozent.<br>
+Die Zahl hinter dem Boolean definiert die Steuer in Prozent. Bedeutet 1.0 sind 1 %. 1.5 sind 1,5 %.
 ```
 Taxation:
-- TRANSACTION_BETWEEN_PLAYERS;false;0.01
+- TRANSACTION_BETWEEN_PLAYERS;false;0.01 
 - CURRENCY_EXCHANGE;false;0.05
 - LOANLENDING;false;0.01
 - LOANREPAYING;false;0.01
@@ -126,22 +148,38 @@ Taxation:
 ```
 
 # Format Ausgabe
+Die Format Ausgabe ist die letztendliche Chatausgabe, bzw. das für den PlaceHolderApi etc.<br>
+Für externe Anwendungen [hier](https://github.com/Avankziar/InterfaceHub/wiki/GER-Explanation-for-Economy#formatoutput) nachschauen.
 ```
 Format:
-  OutputFormat: '&r%number%%siprefix% '
-  GradationQuantity: 1
+  # Das Format des Format definiert, wie es in Text angeordnet werden soll.
+  # %number% ist die eigentliche Zahl, %siprefix% ist das SiPrefix mehr dazu weiter unten und %gradation% ist die letztliche Abstufung
+  # Sollten mehrere Abstufungen dargestellt werden, so wird der OutputFormat für jede Abstufung wiederholt.
+  OutputFormat: '&r%number%%siprefix%  %gradation% '
+  # Definiert welche Abstufungen angezeigt werden soll. Hier sind die Abstufungen Gold, Silber und Kupfer.
+  # -2 würde nur Kupfer anzeigen. -1 würde Silber und Kupfer anzeigen. 0 würde nur Gold anzeigen. 1 würde Gold und Silber anzeigen.
+  # 2 würde Gold, Silber und Kupfer anzeigen. Kleiner als -2 und größer als 2 würde in DIESEM Beispiel nicht anderes anzeigen.
+  # Jedoch mit mehr Abstufungen, würden die Zahlen sind entsprechend weiter verhalten.
+  GradationQuantity: 2
+  # Toggelt ob SIPrefixe benutzt werden sollten.
   UseSIPrefix: true
+  # Definiert wieviele Dezimalzahlen angezeigt werden sollen.
   DecimalPlaces: 2
+  Toggelt ob das Symbol oder die normalen Namen angezeigt werden sollen.
   UseSymbol: true
+  # Definiert das Tausendertrennzeichen
   ThousandSeperator: ','
+  # Definiert das Dezimaltrennzeichen
   DecimalSeperator: .
+  # Definiert die SIPrefixe. Der erste Term definiert die 10er Potenz. 10^3, 10^6 etc. Der zweite Term ist das, was im Chat angezeigt wird.
+  # Sollten SIPrefixe nicht gewünscht sein, so einfach entfernen.
   SIPrefix:
-  - YOTTA;Y
-  - ZETTA;Z
-  - EXA;E
-  - PETA;P
-  - TERA;T
-  - GIGA;G
-  - MEGA;M
-  - KILO;k
+  - 'YOTTA; &4Quadrill'
+  - 'ZETTA; &cTrd.'
+  - 'EXA; &6Trill.'
+  - 'PETA; &eBrd.'
+  - 'TERA; &9Bill.'
+  - 'GIGA; &dMrd.'
+  - 'MEGA; &7Mio.'
+  - 'KILO;&fk'
 ```
