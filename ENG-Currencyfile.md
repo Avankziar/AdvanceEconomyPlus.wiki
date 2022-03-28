@@ -21,7 +21,7 @@ DefaultCurrency: true
 # This value the exchange value to another currency
 # Ex.: This currency has a value of 1.0, another of 5.0. The other one is worth 5 times more than this one, so you have to take advantage of this one
 # Raise currency five times as much money. That means: If you exchange 100 of this one, you get 20 of the other one.
-Default UnitWorth: 1.0
+StandartUnitWorth: 1.0
 
 Currency:
   # Defines whether you want to make the currency exchangeable.
@@ -160,11 +160,11 @@ Format:
   #-2 would show copper only. -1 would indicate silver and copper. 0 would show only gold. 1 would indicate gold and silver.
   #2 would show gold, silver and copper. Less than -2 and greater than 2 would not indicate otherwise in THIS example.
   # However, with more gradations, the numbers would continue to behave accordingly.
-  Gradation Quantity: 2
+  GradationQuantity: 2
   # Toggles whether SIPrefixes should be used.
   UseSIPrefix: true
   # Defines how many decimals should be displayed.
-  Decimal Places: 2
+  DecimalPlaces: 2
   Toggles whether the icon or the normal names should be displayed.
   UseIcon: true
   # Defines the thousands separator
