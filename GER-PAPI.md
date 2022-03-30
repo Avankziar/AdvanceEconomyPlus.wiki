@@ -9,7 +9,9 @@ Wenn von `<currencyuniquename>` die Rede ist, wird immer von der Währung gespro
 `<accountcategory>` definiert die [AccountCategory](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/general/economy/account/AccountCategory.java). Genau so wie es dort angegeben ist, in Großbuchstaben.
 `[var]` sind optionale Variablen. Diese geben andere Ausgaben an. Darunter ist der Kontostand(`balance`, ist immer ausgewählt, wenn nicht weiter spezifiziert wurde), die Accountid(`accountid`), der Accountname(`accountname`), die AccountCategory(`accountcategory`) und der AccountType(`accounttype`).
 
-`%playerbalance_<format>,<currencyuniquename>`<br>
+<br><br>
+
+`%playerbalance_<format>,<currencyuniquename>%`<br>
 Gibt das gesamte Guthaben des Spielers pro Währung an. Jedoch werden Accounts mit der Kategorie TAX und VOID herrausgerechnet.<br>
 Bsp.: `%playerbalance_withformat,dollar%`, gesamtes Guthaben des Spieler als Formatausgabe der Währung `dollar`.
 
