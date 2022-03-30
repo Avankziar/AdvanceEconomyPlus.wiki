@@ -4,10 +4,10 @@ Dazu verbindet sich AEP mit PAPI direkt ohne mit der Cloud etc. zu interagieren.
 # PlaceHolder
 Wegen der MultiWährungsfunktion sowie den unterschiedlichen Accounts ist für AEP es etwas schwieriger das Guthaben eines Spieler anzuzeigen. Daher ist etwas mehr Variabeldefinierung nötig.
 
-Im folgenden ist **format** eine Definierung ob man die Ausgabe als einfache Zahl(_withoutformat_), oder formatiert wie AEP es macht haben möchte(_withformat_).<br>
-Wenn von **currencyuniquename** die Rede ist, wird immer von der Währung gesprochen, wie sie IN der Währungsdatei definiert ist. Wichtig! NICHT wie die Datei heißt, sondern der Uniquename ist gemeint.<br>
-**accountcategory** definiert die [AccountCategory](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/general/economy/account/AccountCategory.java). Genau so wie es dort angegeben ist, in Großbuchstaben.
-**var** sind optionale Variablen. Diese geben andere Ausgaben an. Darunter ist der Kontostand(_balance_, ist immer ausgewählt, wenn nicht weiter spezifiziert wurde), die Accountid(_accountid_), der Accountname(_accountname_), die AccountCategory(_accountcategory_) und der AccountType(_accounttype_).
+Im folgenden ist `<format>` eine Definierung ob man die Ausgabe als einfache Zahl(`<withoutformat>`), oder formatiert wie AEP es macht haben möchte(`<withformat>`).<br>
+Wenn von `<currencyuniquename>` die Rede ist, wird immer von der Währung gesprochen, wie sie IN der Währungsdatei definiert ist. Wichtig! NICHT wie die Datei heißt, sondern der Uniquename ist gemeint.<br>
+`<accountcategory>` definiert die [AccountCategory](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/general/economy/account/AccountCategory.java). Genau so wie es dort angegeben ist, in Großbuchstaben.
+`[var]` sind optionale Variablen. Diese geben andere Ausgaben an. Darunter ist der Kontostand(`[balance]`, ist immer ausgewählt, wenn nicht weiter spezifiziert wurde), die Accountid(`[accountid]`), der Accountname(`[accountname]`), die AccountCategory(`[accountcategory]`) und der AccountType(`[accounttype]`).
 
 `%playerbalance_<format>,<currencyuniquename>`<br>
 Gibt das gesamte Guthaben des Spielers pro Währung an. Jedoch werden Accounts mit der Kategorie TAX und VOID herrausgerechnet.
