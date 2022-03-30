@@ -9,7 +9,7 @@ Whenever `<currencyuniquename>` is mentioned, the currency as defined IN the cur
 `<accountcategory>` defines the [AccountCategory](https://github.com/Avankziar/InterfaceHub/blob/main/src/main/java/me/avankziar/ifh/general/economy/account/AccountCategory.java). Exactly as stated there, in capital letters.
 `[var]` are optional variables. These indicate other expenses. Below that is the account balance(`balance`, is always selected unless otherwise specified), the accountid(`accountid`), the account name(`accountname`), the account category(`accountcategory`) and the account type(`accounttype` ).
 
-
+<br><br>
 
 `%playerbalance_<format>,<currencyuniquename>%`<br>
 Indicates the player's total balance per currency. However, accounts with the category TAX and VOID are calculated.<br>
