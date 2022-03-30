@@ -20,7 +20,7 @@ Commands [[ENG|ENG-Commands]] [[GER|GER-Commands]]
 
 Permission [ENG] [[GER|GER-Permission]]<br>
 Yamls (plugin.yml etc.) [[ENG|ENG-Yamls]] [[GER|GER-Yamls]]<br>
-* Config.yml [[ENG|ENG-Configfile]] [[GER|GER-Configfile]]
+* Config.yml [[ENG|ENG-Config]] [[GER|GER-Config]]
 * Currency.yml [[ENG|ENG-Currencyfile]] [[GER|GER-Currencyfile]]
 
 Log-Mechanic
