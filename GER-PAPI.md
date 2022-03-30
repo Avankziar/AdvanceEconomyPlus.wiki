@@ -10,22 +10,29 @@ Wenn von `<currencyuniquename>` die Rede ist, wird immer von der Währung gespro
 `[var]` sind optionale Variablen. Diese geben andere Ausgaben an. Darunter ist der Kontostand(`balance`, ist immer ausgewählt, wenn nicht weiter spezifiziert wurde), die Accountid(`accountid`), der Accountname(`accountname`), die AccountCategory(`accountcategory`) und der AccountType(`accounttype`).
 
 `%playerbalance_<format>,<currencyuniquename>`<br>
-Gibt das gesamte Guthaben des Spielers pro Währung an. Jedoch werden Accounts mit der Kategorie TAX und VOID herrausgerechnet.
+Gibt das gesamte Guthaben des Spielers pro Währung an. Jedoch werden Accounts mit der Kategorie TAX und VOID herrausgerechnet.<br>
+Bsp.: `%playerbalance_withformat,dollar%`, gesamtes Guthaben des Spieler als Formatausgabe der Währung `dollar`.
 
 `%playerbalancecategory_<format>,<accountcategory>,<currencyuniquename>%`<br>
-Gibt das Guthaben aller Accounts des Spielers mit der angegeben AccountCategory pro Währung wieder.
+Gibt das Guthaben aller Accounts des Spielers mit der angegeben AccountCategory pro Währung wieder.<br>
+Bsp.: `%playerbalancecategory_withoutformat,MAIN,dollar%`, Guthaben aller Account der Kategorie MAIN, der Währung `dollar` ohne Formatierung.
 
 `%playerbalancewithtaxvoid_<format>,<currencyuniquename>%`<br>
-Gibt das gesamte Guthaben des Spielers pro Währung an. Mit TAX und VOID Accounts. Somit das Gesamte Geld im System für diesen Spieler.
+Gibt das gesamte Guthaben des Spielers pro Währung an. Mit TAX und VOID Accounts. Somit das Gesamte Geld im System für diesen Spieler.<br>
+Bsp.: `%playerbalancewithtaxvoid_withformat,dollar%`, gesamtes Guthaben mit Formatausgabe der Währung `Dollar`. Mit TAX und VOID gerechnet.
 
 `%defaultaccount_<format>,<accountcategory>,<currencyuniquename>,[var]%`<br>
-Gibt das Guthaben des Spielers an, jedoch nur des Defaultaccounts der angegeben AccountCategory. Optional sind andere Wert möglich.
+Gibt das Guthaben des Spielers an, jedoch nur des Defaultaccounts der angegeben AccountCategory. Optional sind andere Wert möglich.<br>
+Bsp.: `%defaultaccount_withformat,SAVING,dollar,accounttype%`, Ausgabe des AccounTypen, des Defaultaccount der Kategorie SAVING, der Währung `dollar`.
 
 `%quickpayaccount_<format>,<currencyuniquename>,[var]%`<br>
-Guthaben des QuickpayAccounts. Mit der Währung. Optional andere Variabeln erhältlich
+Guthaben des QuickpayAccounts. Mit der Währung. Optional andere Variabeln erhältlich<br>
+Bsp.: `%quickpayaccount_withformat,dollar,accountname%`, Ausgabe des Accountnamen, des Quickpayaccounts der Währung `dollar`.
 
 `%totalbalance_<format>,<currencyuniquename>%`<br>
-Gesamtes Guthaben im system per Währung
+Gesamtes Guthaben im System per Währung<br>
+Bsp.: `%totalbalance_withformat,dollar%`, formatierte Ausgabe des gesamten Guthaben im System.
 
 `%totalbalance_<format>,<accountcategory>,<currencyuniquename>%`<br>
-Gesamtes Guthaben im System, per Accountcategoriy und Währung.
+Gesamtes Guthaben im System, per Accountcategoriy und Währung.<br>
+Bsp.: `%totalbalance_withformat,SAVING,dollar%`, formatierte Ausgabe des gesamten Guthaben der Accounte mit der Kategorie SAVING im System.
