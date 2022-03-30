@@ -18,7 +18,7 @@ Commands [[ENG|ENG-Commands]] [[GER|GER-Commands]]
 * StandingOrders [[ENG|ENG-Commands#standingorder]] [[GER|GER-Commands#daueraufträge]]
 * Loans [[ENG|ENG-Commands#loans]] [[GER|GER-Commands#kredite]]
 
-Permission [ENG] [[GER|GER-Permission]]<br>
+Permission [[ENG|ENG-Permission]] [[GER|GER-Permission]]<br>
 Yamls (plugin.yml etc.) [[ENG|ENG-Yamls]] [[GER|GER-Yamls]]<br>
 * Config.yml [[ENG|ENG-Config]] [[GER|GER-Config]]
 * Currency.yml [[ENG|ENG-Currencyfile]] [[GER|GER-Currencyfile]]
