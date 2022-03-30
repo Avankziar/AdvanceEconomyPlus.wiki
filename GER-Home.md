@@ -1,6 +1,10 @@
 AdvancedEconomyPlus, oder AEP, genannt, ist ein Economy Plugin. Es simuliert eine Währung für Spieler in Minecraft. Dabei kann man den Währungsnamen sowie das Startgeld natürlich selbst bestimmen.<br>
 **Achtung! Das Plugin benötigt Mysql und das Plugin InterfaceHub! Vault wird aber weiterhin untersützt!**
 
+# Spigot & Bungee
+Früher musst in Bungeecord Serversystem auch AEP auf Bungee und Spigot installiert werden. Nun muss man dies nicht mehr, außer in einer Sache. Sollte man in Zukunft auf dem Bungeecord server eine Economyanbindung haben wollen, so muss dann AEP auch auf den Bungeecord. Denn ja, AEP unterstützt durch IFH eine Bungeecord Economyanbindung.<br>
+Die Nachrichten für den Transaktionsverkehr übernimmt nun ein Plugin, welches IFH MessageToBungee anbieten. (SimpleChatChannels kann das ;) )
+
 # Features
 * Ein einzig für AEP, sowie andere die wollen^^, geschriebens neues *Vault* Plugin names InterfaceHub
 * Alsolute Grundbefehle, wie pay, take etc.
