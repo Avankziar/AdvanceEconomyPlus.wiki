@@ -10,7 +10,8 @@ Once you have done this, you can rename the old AEP folder so that a new one can
 You downloaded the plugin and dragged it to your server. Now you restart the server.<br>
 A folder is now created on each server. **If you just want to do a simple configuration, I recommend that you only edit one server first and then simply copy it over.**<br>
 The self-created folder `AdvancedEconomyPlus` contains the files `config.yml`, `commands.yml` and the subfolders `Currencies`, `Languages` and `LoggerSettings`.<br>
-Remember, the plugin has NOT activated because the specific significant setting has not yet been made. As long as this has not happened, the plugin will not activate itself. **Therefore carry out the second restart when all settings have been made**.
+Remember, the plugin has NOT activated because the specific significant setting has not yet been made. As long as this has not happened, the plugin will not activate itself. **Therefore carry out the second restart when all settings have been made**.<br>
+I would like to point out that AEP is no longer necessarily needed on bungee cord. It just has to be on bungeecord if you plan to interact with the economy system at the bungeecord level through IFH.
 
 ### Step 2 config.yml
 The `config.yml` contains 2 significant settings. Both are at the very beginning. The language `Language:` and everything that has to do with Mysql.<br>
