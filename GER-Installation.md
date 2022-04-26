@@ -10,7 +10,8 @@ Hab ihr dies getan, so könnt ihr den Alten AEP Ordner so umbenennen, dass sich 
 Ihr habt das Plugin heruntergeladen und auf euren Server gezogen. Nun startet ihr den Server neu.<br>
 Es erstellt sich nun auf jedem Server ein Ordner. **Solltet ihr nur eine einfach Konfiguration vornehmen wollen, so empfehle ich euch, erstmal nur einen Server zu bearbeiten und dies dann einfach herüber zu kopieren.**<br>
 Der sich selbst erstellte Ordner `AdvancedEconomyPlus` beinhaltet die Datein `config.yml`, `commands.yml` und die Subordner `Currencies`, `Languages` und `LoggerSettings`.<br>
-Bedenkt, das Plugin hat sich NICHT aktiviert, denn die bestimmte signifikate Einstellung wurden noch nicht getätigt. Solange dies nicht erfolgte, wird das Plugin sich auch nicht aktivieren. **Daher den zweiten Restart vollziehen, wenn alle Einstellungen gemacht worden sind**.
+Bedenkt, das Plugin hat sich NICHT aktiviert, denn die bestimmte signifikate Einstellung wurden noch nicht getätigt. Solange dies nicht erfolgte, wird das Plugin sich auch nicht aktivieren. **Daher den zweiten Restart vollziehen, wenn alle Einstellungen gemacht worden sind**.<br>
+Ich weise darauf hin AEP wird nicht mehr unbedingt auf Bungeecord gebraucht. Es muss nur noch auf Bungeecord sein, solltet ihr vorhaben durch IFH auf der Bungeecordebene mit dem Economysytem zu interagieren.
 
 ### Schritt 2 config.yml
 Die `config.yml` enthält 2 signifikate Einstellungen. Beide befinden sich ganz zu Anfang. Die Sprache `Language:` und alles was mit Mysql zu tun hat.<br>
