@@ -26,11 +26,11 @@ Die Linke bezieht sich dabei dann auf die Rechte, denn sie legt fest ob die Eins
 
 # Text Parameter
 ![LS-Text](https://user-images.githubusercontent.com/48923414/103367232-df940f80-4ac4-11eb-8912-2a0d06557135.JPG)<br>
-Die vier Text Parameter stehen für (Ab)Sender, Auftraggeber, Empfänger und Kommentar.<br>
+Die vier Text Parameter stehen für Account, Auftraggeber, Kategorie und Kommentar.<br>
 Dabei verweisen diese beim Klick auf die Icons auf einen Chattext, welcher ein Befehl vorschlägt. Intern setzt das Plugin es so, dass es genau weiß, welchen Text Parameter nun geändert wird.<br>
 Alle Text Parameter folgen der Groß- und Kleinschreibung.<br>
-Beim Absender und beim Empfänger gibt es 2 Möglichkeiten die zu suchenden Accounts zu finden. Entweder gibt man deren ID ein als Zahl, oder man gibt den Account Eigentümer gefolgt vom Accountnamen ein. Beim Auftraggeber wird der Name eines Spielers Intern in deren UUID umgewandelt.<br>
-Beim Kommentar Parameter, kann man sich das zu Suchende Wort einfach reinschreiben, es macht keinen Unterschied ob das gesuchte Wort am Anfang, am Ende oder in der Mitte des Satzes ist. Beim Kommentar ist auch der Farbcode (&...) zu beachten. Sowie kann man beim Kommentar auch ganze Sätze angeben.<br>
+Beim Account gibt es 2 Möglichkeiten den zu suchenden Account zu finden. Entweder gibt man deren ID ein als Zahl, oder man gibt den Account Eigentümer gefolgt vom Accountnamen ein. Beim Auftraggeber wird der Name eines Spielers Intern in deren UUID umgewandelt.<br>
+Bei der Kategorie und dem Kommentar Parameter, kann man sich das zu Suchende Wort einfach reinschreiben. Beim Kommentar es macht keinen Unterschied ob das gesuchte Wort am Anfang, am Ende oder in der Mitte des Satzes ist. Beim Kommentar ist auch der Farbcode (&...) zu beachten. Sowie kann man beim Kommentar auch ganze Sätze angeben.<br>
 Hierbei gilt natürlich, umso präziser umso besser.
 
 # Minimum Parameter
