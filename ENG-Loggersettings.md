@@ -26,10 +26,11 @@ The left then refers to the right, because it determines whether the setting of 
 
 # Text parameter
 ![LS-Text](https://user-images.githubusercontent.com/48923414/103367232-df940f80-4ac4-11eb-8912-2a0d06557135.JPG)<br>
-The four text parameters stand for (Ab)Sender, Client, Recipient and Comment.<br>
-When clicking on the icons, these refer to a chat text, which suggests a command. Internally, the plugin sets it so that it knows exactly which text parameter will now be changed.<br>
-For the sender and the recipient there are 2 ways to find the accounts to search. Either you enter their ID as a number, or you enter the account owner followed by the account name. For the client, the name of a player is converted internally to their UUID.<br>
-In the comment parameter, you can simply write in the word to be searched, it makes no difference whether the searched word is at the beginning, at the end or in the middle of the sentence. With the comment is also the color code (&...) to consider. As well as one can indicate also whole sentences with the comment.<br>
+The four text parameters stand for account, client, category and comment.<br>
+When clicking on the icons, they refer to a chat text, which suggests a command. Internally, the plugin sets it so that it knows exactly which text parameter is now changed.<br>
+All text parameters are case sensitive.<br>
+For the account, there are 2 ways to find the account to search. Either you enter their ID as a number, or you enter the account owner followed by the account name. For the client, the name of a player is converted internally to their UUID.<br>
+For the category and comment parameters, you can simply type in the word you want to search for. In the comment it makes no difference if the searched word is at the beginning, at the end or in the middle of the sentence. The color code (&...) is also important for the comment. You can also enter whole sentences in the comment.<br>
 Of course, the more precise the better.
 
 # Minimum parameter
