@@ -11,30 +11,30 @@ Wenn von `<currencyuniquename>` die Rede ist, wird immer von der Währung gespro
 
 <br><br>
 
-`%playerbalance_<format>,<currencyuniquename>%`<br>
+`%aep_playerbalance_<format>,<currencyuniquename>%`<br>
 Gibt das gesamte Guthaben des Spielers pro Währung an. Jedoch werden Accounts mit der Kategorie TAX und VOID herrausgerechnet.<br>
-Bsp.: `%playerbalance_withformat,dollar%`, gesamtes Guthaben des Spieler als Formatausgabe der Währung `dollar`.
+Bsp.: `%aep_playerbalance_withformat,dollar%`, gesamtes Guthaben des Spieler als Formatausgabe der Währung `dollar`.
 
-`%playerbalancecategory_<format>,<accountcategory>,<currencyuniquename>%`<br>
+`%aep_playerbalancecategory_<format>,<accountcategory>,<currencyuniquename>%`<br>
 Gibt das Guthaben aller Accounts des Spielers mit der angegeben AccountCategory pro Währung wieder.<br>
-Bsp.: `%playerbalancecategory_withoutformat,MAIN,dollar%`, Guthaben aller Account der Kategorie MAIN, der Währung `dollar` ohne Formatierung.
+Bsp.: `%aep_playerbalancecategory_withoutformat,MAIN,dollar%`, Guthaben aller Account der Kategorie MAIN, der Währung `dollar` ohne Formatierung.
 
-`%playerbalancewithtaxvoid_<format>,<currencyuniquename>%`<br>
+`%aep_playerbalancewithtaxvoid_<format>,<currencyuniquename>%`<br>
 Gibt das gesamte Guthaben des Spielers pro Währung an. Mit TAX und VOID Accounts. Somit das Gesamte Geld im System für diesen Spieler.<br>
-Bsp.: `%playerbalancewithtaxvoid_withformat,dollar%`, gesamtes Guthaben mit Formatausgabe der Währung `Dollar`. Mit TAX und VOID gerechnet.
+Bsp.: `%aep_playerbalancewithtaxvoid_withformat,dollar%`, gesamtes Guthaben mit Formatausgabe der Währung `Dollar`. Mit TAX und VOID gerechnet.
 
-`%defaultaccount_<format>,<accountcategory>,<currencyuniquename>,[var]%`<br>
+`%aep_defaultaccount_<format>,<accountcategory>,<currencyuniquename>,[var]%`<br>
 Gibt das Guthaben des Spielers an, jedoch nur des Defaultaccounts der angegeben AccountCategory. Optional sind andere Wert möglich.<br>
-Bsp.: `%defaultaccount_withformat,SAVING,dollar,accounttype%`, Ausgabe des AccounTypen, des Defaultaccount der Kategorie SAVING, der Währung `dollar`.
+Bsp.: `%aep_defaultaccount_withformat,SAVING,dollar,accounttype%`, Ausgabe des AccounTypen, des Defaultaccount der Kategorie SAVING, der Währung `dollar`.
 
-`%quickpayaccount_<format>,<currencyuniquename>,[var]%`<br>
+`%aep_quickpayaccount_<format>,<currencyuniquename>,[var]%`<br>
 Guthaben des QuickpayAccounts. Mit der Währung. Optional andere Variabeln erhältlich<br>
-Bsp.: `%quickpayaccount_withformat,dollar,accountname%`, Ausgabe des Accountnamen, des Quickpayaccounts der Währung `dollar`.
+Bsp.: `%aep_quickpayaccount_withformat,dollar,accountname%`, Ausgabe des Accountnamen, des Quickpayaccounts der Währung `dollar`.
 
-`%totalbalance_<format>,<currencyuniquename>%`<br>
+`%aep_totalbalance_<format>,<currencyuniquename>%`<br>
 Gesamtes Guthaben im System per Währung<br>
-Bsp.: `%totalbalance_withformat,dollar%`, formatierte Ausgabe des gesamten Guthaben im System.
+Bsp.: `%aep_totalbalance_withformat,dollar%`, formatierte Ausgabe des gesamten Guthaben im System.
 
-`%totalbalance_<format>,<accountcategory>,<currencyuniquename>%`<br>
+`%aep_totalbalance_<format>,<accountcategory>,<currencyuniquename>%`<br>
 Gesamtes Guthaben im System, per Accountcategoriy und Währung.<br>
-Bsp.: `%totalbalance_withformat,SAVING,dollar%`, formatierte Ausgabe des gesamten Guthaben der Accounte mit der Kategorie SAVING im System.
+Bsp.: `%aep_totalbalance_withformat,SAVING,dollar%`, formatierte Ausgabe des gesamten Guthaben der Accounte mit der Kategorie SAVING im System.
