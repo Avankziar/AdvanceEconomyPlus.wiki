@@ -11,30 +11,30 @@ Whenever `<currencyuniquename>` is mentioned, the currency as defined IN the cur
 
 <br><br>
 
-`%playerbalance_<format>,<currencyuniquename>%`<br>
+`%aep_playerbalance_<format>,<currencyuniquename>%`<br>
 Indicates the player's total balance per currency. However, accounts with the category TAX and VOID are calculated.<br>
-Ex: `%playerbalance_withformat,dollar%`, total player balance as format output of currency `dollar`.
+Ex: `%aep_playerbalance_withformat,dollar%`, total player balance as format output of currency `dollar`.
 
-`%playerbalancecategory_<format>,<accountcategory>,<currencyuniquename>%`<br>
+`%aep_playerbalancecategory_<format>,<accountcategory>,<currencyuniquename>%`<br>
 Returns the balance of all accounts of the player with the specified AccountCategory per currency.<br>
-E.g.: `%playerbalancecategory_withoutformat,MAIN,dollar%`, balance of all accounts of category MAIN, currency `dollar` without formatting.
+E.g.: `%aep_playerbalancecategory_withoutformat,MAIN,dollar%`, balance of all accounts of category MAIN, currency `dollar` without formatting.
 
-`%playerbalancewithtaxvoid_<format>,<currencyuniquename>%`<br>
+`%aep_playerbalancewithtaxvoid_<format>,<currencyuniquename>%`<br>
 Indicates the player's total balance per currency. With TAX and VOID accounts. Thus the total money in the system for this player.<br>
-Ex: `%playerbalancewithtaxvoid_withformat,dollar%`, total balance with format output of currency `dollar`. Calculated with TAX and VOID.
+Ex: `%aep_playerbalancewithtaxvoid_withformat,dollar%`, total balance with format output of currency `dollar`. Calculated with TAX and VOID.
 
-`%defaultaccount_<format>,<accountcategory>,<currencyuniquename>,[var]%`<br>
+`%aep_defaultaccount_<format>,<accountcategory>,<currencyuniquename>,[var]%`<br>
 Indicates the balance of the player, but only of the default account of the specified AccountCategory. Other values ​​are optional.<br>
-Example: `%defaultaccount_withformat,SAVING,dollar,accounttype%`, output of the account type, the default account of the SAVING category, the currency `dollar`.
+Example: `%aep_defaultaccount_withformat,SAVING,dollar,accounttype%`, output of the account type, the default account of the SAVING category, the currency `dollar`.
 
-`%quickpayaccount_<format>,<currencyuniquename>,[var]%`<br>
+`%aep_quickpayaccount_<format>,<currencyuniquename>,[var]%`<br>
 Credit of the Quickpay account. With the currency. Optionally other variables available<br>
-Example: `%quickpayaccount_withformat,dollar,accountname%`, output of the account name, the Quickpayaccount currency `dollar`.
+Example: `%aep_quickpayaccount_withformat,dollar,accountname%`, output of the account name, the Quickpayaccount currency `dollar`.
 
-`%totalbalance_<format>,<currencyuniquename>%`<br>
+`%aep_totalbalance_<format>,<currencyuniquename>%`<br>
 Total balance in the system by currency<br>
-Example: `%totalbalance_withformat,dollar%`, formatted output of the total balance in the system.
+Example: `%aep_totalbalance_withformat,dollar%`, formatted output of the total balance in the system.
 
-`%totalbalance_<format>,<accountcategory>,<currencyuniquename>%`<br>
+`%aep_totalbalance_<format>,<accountcategory>,<currencyuniquename>%`<br>
 Total balance in the system, by account category and currency.<br>
-E.g.: `%totalbalance_withformat,SAVING,dollar%`, formatted output of the total balance of accounts with the SAVING category in the system.
+E.g.: `%aep_totalbalance_withformat,SAVING,dollar%`, formatted output of the total balance of accounts with the SAVING category in the system.
