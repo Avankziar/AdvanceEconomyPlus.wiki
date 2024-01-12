@@ -42,10 +42,10 @@ Hier folgen alle Befehle um Eigenschaften oder Rechte für Accounts zu veränder
 |/aep account manage <Spielername> <Accountname> <Spielername, welcher das Recht erhält> <Managementtype>|Gibt einem anderen Spieler auf dem Account ein bestimmtes Recht. (Setzt voraus, dass man das Administrierungsrecht für den Account hat. Bzw. für das Eigentümeränderungsrecht und das Defaultaccountrecht mussen dann seperat vorhanden sein!)||
 |/aep account open <Währungsname> <Spielername/NPC/Server> <Accountname> <Accountkategorie> [Accounttype] [Economyentitytype]|Öffnet einen neuen Account für den Spieler/NPC/Server für die angegebenen Parameter. (NPC und Serveraccount bedarf es einer zusätzlichen Perm). Die Permission wird per Zählpermission definiert. Mehr dazu [hier](https://github.com/Avankziar/AdvanceEconomyPlus/wiki/GER-Permission#countperm)||
 |/aep account overdue|Listet alle Spieler auf, alle Accounts der Spieler im Hover einsehbar, welche seit längerem nicht mehr online waren. Durch einen per config.yml ausschaltbaren automatischen Löschungtask, werden Spieler die dort stehen innerhalb von *Standart* 30 weitern Tagen gelöscht mit all ihren Accounts. Alles in der config.yml einstellbar, bzw. ausstellbar. Dieser Befehl kann für die Erbreihenfolge von Accounts genutzt werden. (Für Städte, Gilden etc.)||
-|/aep account setdefault <Spielername> <Accountname>|Setzt den angegebenen Account als Defaultaccount. Dies ist für die externe Pluginanbindung sehr wichtig. Bspw. wird so definiert, ob ein vorhandener Shopaccount für ein mögliches Shopplugin greifbar ist. (Anstelle alles auf den MAIN Account zu schieben)||
-|/aep account setname <Spielername> <Accountname> <Neuer Name>|Setzt den Namen des Account neu. Muss dafür Eigentümer sein.||
-|/aep account setowner <Spielername> <Accountname> <Neuer Eigentümer>|Setzt einen neuen Eigentümer. Muss dafür eine Bypassperm haben oder das jeweilige Recht für den Account haben.||
-|/aep account setquickpay <Accountname>|Setzt den angegebenen Account als Quickpay. Siehe dazu /aep pay die Kurzversion.||
+|/aep account setdefault &lt;Spielername&gt; &lt;Accountname&gt;|Setzt den angegebenen Account als Defaultaccount. Dies ist für die externe Pluginanbindung sehr wichtig. Bspw. wird so definiert, ob ein vorhandener Shopaccount für ein mögliches Shopplugin greifbar ist. (Anstelle alles auf den MAIN Account zu schieben)||
+|/aep account setname &lt;Spielername&gt; &lt;Accountname&gt; &lt;Neuer Name&gt;|Setzt den Namen des Account neu. Muss dafür Eigentümer sein.||
+|/aep account setowner &lt;Spielername&gt; &lt;Accountname&gt; &lt;Neuer Eigentümer&gt;|Setzt einen neuen Eigentümer. Muss dafür eine Bypassperm haben oder das jeweilige Recht für den Account haben.||
+|/aep account setquickpay &lt;Accountname&gt;|Setzt den angegebenen Account als Quickpay. Siehe dazu /aep pay die Kurzversion.||
 
 # Money
 (Alles was mit dem Spieler und seinen eigenen Geld zu tun hat, sowie die Transaktionen)<br>
