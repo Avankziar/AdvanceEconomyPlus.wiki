@@ -38,3 +38,7 @@ Example: `%aep_totalbalance_withformat,dollar%`, formatted output of the total b
 `%aep_totalbalance_<format>,<accountcategory>,<currencyuniquename>%`<br>
 Total balance in the system, by account category and currency.<br>
 E.g.: `%aep_totalbalance_withformat,SAVING,dollar%`, formatted output of the total balance of accounts with the SAVING category in the system.
+
+`%aep_top_<1 to 10>_<format>%`
+Top 10 player balance without TAX and VOID for the default digital currency. With and without format.
+Example: `%aep_top_1_withformat%`, formatted output of the top 1 player of all his accounts but without AccountCategory TAX or VOID.
