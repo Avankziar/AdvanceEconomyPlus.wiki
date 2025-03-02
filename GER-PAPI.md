@@ -38,3 +38,7 @@ Bsp.: `%aep_totalbalance_withformat,dollar%`, formatierte Ausgabe des gesamten G
 `%aep_totalbalance_<format>,<accountcategory>,<currencyuniquename>%`<br>
 Gesamtes Guthaben im System, per Accountcategoriy und Währung.<br>
 Bsp.: `%aep_totalbalance_withformat,SAVING,dollar%`, formatierte Ausgabe des gesamten Guthaben der Accounte mit der Kategorie SAVING im System.
+
+`%aep_top_<1 bis 10>_<format>%`
+Top 10 Spielerguthaben ohne TAX und VOID für die default Digitale Währung. Mit und ohne Format.
+Beispiel: `%aep_top_1_withformat%`, formatierte Ausgabe des Top 1 Spielers aller seiner Accounts jedoch ohne AccountCategory TAX oder VOID.
